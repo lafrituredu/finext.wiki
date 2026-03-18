@@ -5,6 +5,6 @@
 
    · SCRUM Master Sprint1 \[ **Edu** \]
 
-   ·Scrum Master Sprint2 \[ **Marc** \]
+   ·SCRUM Master Sprint2 \[ **Marc** \]
 
-   ·Scrum Master Sprint3 \[ **Jeremy** \]
+   ·SCRUM Master Sprint3 \[ **Jeremy** \]
