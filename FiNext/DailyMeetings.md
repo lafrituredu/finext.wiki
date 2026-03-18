@@ -1,11 +1,10 @@
-# **Daily Meetings**
 
 ## **18/03/2026**
 
 | Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
 |--------|----------------------------------------|-----------------------------|-----------------------------------------|
 | Eduardo Rubio | Acabe mis diapositivas de la presentación, acabamos el guion del video y continuamos con la ficha del proyecto. | Estudiar y mejorar la presentación y presentar el proyecto. | No |
-| Jeremy Intriago | Acabo con sus diapositivas,  acabo el video anuncio de FiNext, y acabo el spint planning. | Presentar y revisar la ficha. | No |
+| Jeremy Intriago | Acabo con sus diapositivas, acabo el video anuncio de FiNext, y acabo el spint planning. | Presentar y revisar la ficha. | No |
 | Marc Gilvert | Acabo con sus diapositivas, acabo el apartado de las vistas principales en la ficha. | Revisar presentación y presentar. | No |
 
 ## **17/03/2026**
