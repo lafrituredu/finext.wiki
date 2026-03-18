@@ -5,24 +5,22 @@
 | Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
 |--------|----------------------------------------|-----------------------------|-----------------------------------------|
 | Eduardo Rubio | Acabe mis diapositivas de la presentación, acabamos el guion del video y continuamos con la ficha del proyecto. | Estudiar y mejorar la presentación y presentar el proyecto. | No |
-| Jeremy Intriago |  |  |  |
-| Marc Gilvert |  |  |  |
-
+| Jeremy Intriago | Acabo con sus diapositivas,  acabo el video anuncio de FiNext, y acabo el spint planning. | Presentar y revisar la ficha. | No |
+| Marc Gilvert | Acabo con sus diapositivas, acabo el apartado de las vistas principales en la ficha. | Revisar presentación y presentar. | No |
 
 ## **17/03/2026**
 
 | Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
 |--------|----------------------------------------|-----------------------------|-----------------------------------------|
 | Eduardo Rubio | Empecé a organizar la presentación, el guion del video y la ficha del proyecto. | Continuar con la presentación y con la ficha del proyecto. | No |
-| Jeremy Intriago |  |  |  |
-| Marc Gilvert |  |  |  |
-
+| Jeremy Intriago | Acabar el sprint planning y crear con IA una demo del proyecto (orientativa). | Continuar con la ficha del proyecto | No |
+| Marc Gilvert | Pendiente de hablar con la profesora para confirmar grupo y ponerse al día de que hacer en el proyecto | Terminar la presentación y proponer ideas de video con IA, además de continuar con el guion | No |
 
 ## **16/03/2026**
 
 | Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
 |--------|----------------------------------------|-----------------------------|-----------------------------------------|
-| Eduardo Rubio | No vine, estaba enfermo... | Empezar la presentación, el guion del video y continuar con la ficha del proyecto | No sabemos si la presentación del proyecto es el miércoles o el viernes... |
-| Jeremy Intriago |  |  |  |
-| Marc Gilvert |  |  |  |
+| Eduardo Rubio | \- | Empezar la presentación, el guion del video y continuar con la ficha del proyecto | No sabemos si la presentación del proyecto es el miércoles o el viernes... |
+| Jeremy Intriago | Definir aspectos del proyecto con los profesores | Continuar con la ficha del proyecto y planificar los sprints | No sabemos como tiene que ser el video. |
+| Marc Gilvert | \- | Pendiente de hablar con la profesora para confirmar grupo | Pendiente de confirmar el grupo |
 
