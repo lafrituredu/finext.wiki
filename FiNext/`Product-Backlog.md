@@ -1,3 +1,14 @@
+<h1>Non-Functional Tasks TODO</h1>
+T1-DB M-ER Desgin
+T2-Mockup/Wireframes Design
+T3-UserCases Diagram
+T4-Develop Navbar
+T5-Develop Footer
+T6-Develop HomePage
+T7-Develop AboutUs
+T8-Develop Login
+T9-Develop Register
+T10-Develop DashboardHome
 <h1>User Stories</h1>
 
 **Income and Expense Management**<br/>
