@@ -1,7 +1,3 @@
-<h1>Tasks TODOs</h1>
-T1-Design Database M-ER<br/>
-T2-Design Mockup/Wireframes<br/>
-
 <h1>User Stories</h1>
 
 **Income and Expense Management**<br/>
@@ -27,3 +23,4 @@ H12 - As a user, I want to generate PDF reports with income and expense charts.<
 **Role Management**<br/>
 H13 - As a manager, I want to manage client accounts.<br/>
 H14 - As a user, I want to invite a manager to my account.<br/>
+
