@@ -12,21 +12,29 @@ title: FiNext Home
   * Sprint Review Meeting
   * Sprint Retrospective Meeting
   * Documentacion
+
+    \<hr\>
 * **Sprint1** - SCRUM Master \[Edu\]
   * Daily meeting
   * Product Backlog
   * Sprint Review Meeting
   * Sprint Retrospective Meeting
   * Documentacion
+
+    \<hr\>
 * **Sprint2** - SCRUM Master \[Marc\]
   * Daily meeting
   * Product Backlog
   * Sprint Review Meeting
   * Sprint Retrospective Meeting
   * Documentacion
+
+    \<hr\>
 * **Sprint3** - SCRUM Master \[Jeremy\]
   * Daily meeting
   * Product Backlog
   * Sprint Review Meeting
   * Sprint Retrospective Meeting
   * Documentacion
+
+  \<hr\>
