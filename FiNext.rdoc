@@ -13,7 +13,7 @@ title: FiNext Home
   * Sprint Retrospective Meeting
   * Documentacion
 
-    \<hr\>
+   <hr>
 * **Sprint1** - SCRUM Master \[Edu\]
   * Daily meeting
   * Product Backlog
