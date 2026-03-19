@@ -6,7 +6,7 @@
      * [Dailies (Sprint0)](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/FiNext/DailyMeetings)
      * Sprint Review Meeting
      * Sprint Retrospective Meeting
-   * Product Backlog
+   * [Product Backlog](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/Product-Backlog)
    * Documentation
 3. Sprint1
    * Meetings minutes
