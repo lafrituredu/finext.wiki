@@ -1,15 +1,15 @@
 <h1>Non-Functional Tasks TODO</h1>
-T1-DB M-ER Desgin
-T2-Mockup/Wireframes Design
-T3-UserCases Diagram
-T4-Develop Navbar
-T5-Develop Footer
-T6-Develop HomePage
-T7-Develop AboutUs
-T8-Develop Login
-T9-Develop Register
-T10-Develop DashboardHome
-<h1>User Stories</h1>
+T1-DB M-ER Desgin <br/>
+T2-Mockup/Wireframes Design <br/>
+T3-UserCases Diagram <br/>
+T4-Develop Navbar <br/>
+T5-Develop Footer <br/>
+T6-Develop HomePage <br/>
+T7-Develop AboutUs <br/>
+T8-Develop Login <br/>
+T9-Develop Register <br/>
+T10-Develop DashboardHome <br/>
+<h1>User Stories</h1> 
 
 **Income and Expense Management**<br/>
 H1 - As a user, I want to record income so that I can track my money.<br/>
