@@ -46,5 +46,5 @@ CU12 - As a user, I want to generate PDF reports with income and expense charts.
 ---
 
 **Role Management**\
-13 - As a manager, I want to manage client accounts.\
-14 - As a user, I want to invite a manager to my account.
+CU13 - As a manager, I want to manage client accounts.\
+CU14 - As a user, I want to invite a manager to my account.
