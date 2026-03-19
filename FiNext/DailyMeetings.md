@@ -1,5 +1,5 @@
 ---
-title: "\U0001F4C5 Daily Meetings"
+title: "\U0001F4C5 Daily Meetings [Sprint 0]"
 ---
 ## **19/03/2026**
 
