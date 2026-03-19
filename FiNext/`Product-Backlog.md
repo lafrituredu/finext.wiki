@@ -2,13 +2,16 @@
 T1-Design Database M-ER
 T2-
 <h1>User Stories</h1>
+
 **Income and Expense Management**<br/>
 H1 - As a user, I want to record income so that I can track my money.<br/>
 H2 - As a user, I want to record expenses so that I can know how much I spend each month.<br/>
 H3 - As a user, I want to assign categories to my expenses so that I can better understand my spending.<br/><hr/>
+
 **Cash Flow**<br/>
 H4 - As a user, I want to visualize my monthly cash flow so that I know how much money I have left.<br/>
 H5 - As a user, I want to see my cash flow over the last 3, 6, and 12 months so that I can analyze my financial evolution.<br/><hr/>
+
 **Recurring Expenses**<br/>
 H6 - As a user, I want to create monthly recurring expenses so that they are automatically added each month.<br/>
 H7 - As a user, I want to manage non-recurring expenses so that I can record one-time payments.<br/><hr/>
