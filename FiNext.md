@@ -1,10 +1,35 @@
 # **FiNext Home**
 
-1. [Project Definition File](https://docs.google.com/document/d/139VLF8Z5PZnoHrhDA0xaWhXxErj74OXg8kHgA2juGRo/edit?tab=t.0#heading=h.5cc2u6d5l759)
-2. [Daily Meetings](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/FiNext/DailyMeetings)
-
-   · SCRUM Master Sprint1 \[ **Edu** \]
-
-   ·SCRUM Master Sprint2 \[ **Marc** \]
-
-   ·SCRUM Master Sprint3 \[ **Jeremy** \]
+1. Project Definition and Introduction
+2. Sprint0
+   * Meetings minutes
+     * [Dailies (Sprint0)](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/FiNext/DailyMeetings)
+     * Sprint Review Meeting
+     * Sprint Retrospective Meeting
+   * Product Backlog
+   * Documentation
+3. Sprint1
+   * Meetings minutes
+     * Sprint Planning Meeting: Sprint Goal & Sprint Backlog
+     * Dailies (Sprint1)
+     * Backlog Refinement Meeting
+     * Sprint Review Meeting
+     * Sprint Retrospective Meeting
+   * Product Backlog / Sprint1 Backlog
+   * Documentation
+4. Sprint2
+   * Meetings minutes
+     * Sprint Planning Meeting: Sprint Goal & Sprint Backlog
+     * Dailies (Sprint2)
+     * Backlog Refinement Meeting
+     * Sprint Review Meeting
+     * Sprint Retrospective Meeting
+   * Product Backlog / Sprint2 Backlog
+   * Documentation
+5. Sprint3
+   * Meetings minutes
+     * Sprint Planning Meeting: Sprint Goal & Sprint Backlog
+     * Dailies (Sprint3)
+     * Backlog Refinement Meeting
+   * Product Backlog / Sprint3 Backlog
+   * Documentation
