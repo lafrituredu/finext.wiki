@@ -1,5 +1,5 @@
 ---
-title: FiNext Home
+title: FiNext Homepage
 ---
 1. **Project Definition and Introduction**
 2. **Calendar**
