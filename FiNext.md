@@ -7,7 +7,7 @@ Welcome to the **FiNext** project documentation. Here you will find all the rele
 
 ---
 
-## :pushpin: Overview
+## :pushpin: Proyect
 
 - :book: **Project Definition and Introduction**
 - :date: [**Calendar**](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/FiNext/Calendar)
