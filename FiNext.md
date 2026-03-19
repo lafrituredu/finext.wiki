@@ -1,3 +1,6 @@
+---
+title: FiNext Home
+---
 # 
 
 1. Project Definition and Introduction
