@@ -1,6 +1,13 @@
 ---
 title: "\U0001F4C5 Daily Meetings"
 ---
+## **19/03/2026**
+
+| Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
+|--------|----------------------------------------|-----------------------------|-----------------------------------------|
+| Eduardo Rubio | Comencé a plantear ideas sobre paletas de colores, fuentes, etc... y presentamos el proyecto. | Comenzar el wireframe de la vista home | No |
+| Jeremy Intriago | Comenzar a plantear ideas sobre el mockup y presentamos el proyecto. | Continuar con el mockup | No |
+| Marc Gilvert | Revisar la presentación y el proyecto y presentar el proyecto. | Mockups del login y register | No |
 
 ## **18/03/2026**
 
