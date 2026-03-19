@@ -5,6 +5,7 @@ title: FiNext Home
 2. **Calendar**
 3. **Documentación**
 4. **Sprints**
+<hr/>
 
 * **Sprint0** - SCRUM Master \[Edu\]
   * [Daily meeting](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/FiNext/DailyMeetings)
@@ -13,6 +14,7 @@ title: FiNext Home
   * Sprint Retrospective Meeting
   * Documentacion
 <hr/>
+
 * **Sprint1** - SCRUM Master \[Edu\]
   * Daily meeting
   * Product Backlog
@@ -21,6 +23,7 @@ title: FiNext Home
   * Documentacion
 
 <hr/>
+
 * **Sprint2** - SCRUM Master \[Marc\]
   * Daily meeting
   * Product Backlog
@@ -29,6 +32,7 @@ title: FiNext Home
   * Documentacion
 
 <hr/>
+
 * **Sprint3** - SCRUM Master \[Jeremy\]
   * Daily meeting
   * Product Backlog
