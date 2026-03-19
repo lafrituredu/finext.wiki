@@ -1,4 +1,4 @@
-# **FiNext Home**
+# 
 
 1. Project Definition and Introduction
 2. Sprint0
