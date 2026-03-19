@@ -4,6 +4,8 @@
 |-----------|-------------|
 | Name |  |
 | ID ||
+| Author ||
+| Date ||
 | Description |  |
 | Actors |  |
 | Preconditions |  |
