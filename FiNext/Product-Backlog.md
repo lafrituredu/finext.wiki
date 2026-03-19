@@ -5,13 +5,7 @@ title: Product Backlog
 T1-DB M-ER Design <br/>
 T2-Mockup/Wireframes Design <br/>
 T3-UserCases Diagram <br/>
-T4-Develop Navbar <br/>
-T5-Develop Footer <br/>
-T6-Develop HomePage <br/>
-T7-Develop AboutUs <br/>
-T8-Develop Login <br/>
-T9-Develop Register <br/>
-T10-Develop DashboardHome <br/>
+
 <h1>User Stories</h1> 
 
 **Income and Expense Management**<br/>
