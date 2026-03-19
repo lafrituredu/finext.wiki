@@ -1,5 +1,5 @@
 <h1>Non-Functional Tasks TODO</h1>
-T1-DB M-ER Desgin <br/>
+T1-DB M-ER Design <br/>
 T2-Mockup/Wireframes Design <br/>
 T3-UserCases Diagram <br/>
 T4-Develop Navbar <br/>
