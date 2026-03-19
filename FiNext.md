@@ -1,32 +1,73 @@
 ---
 title: FiNext Homepage
 ---
-1. **Project Definition and Introduction**
-2. [**Calendar**](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/FiNext/Calendar)
-3. **Documentación**
-4. **Sprints**
+## 🚀 FiNext - Project Wiki
 
-* Sprint0 - SCRUM Master \[Edu\]
-  * [Daily meeting](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/FiNext/DailyMeetings)
-  * [Product Backlog](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/FiNext/%60Product-Backlog)
-  * Sprint Review Meeting
-  * Sprint Retrospective Meeting
-  * Documentacion
-* Sprint1 - SCRUM Master \[Edu\]
-  * Daily meeting
-  * Product Backlog
-  * Sprint Review Meeting
-  * Sprint Retrospective Meeting
-  * Documentacion
-* Sprint2- SCRUM Master \[Marc\]
-  * Daily meeting
-  * Product Backlog
-  * Sprint Review Meeting
-  * Sprint Retrospective Meeting
-  * Documentacion
-* Sprint3 - SCRUM Master \[Jeremy\]
-  * Daily meeting
-  * Product Backlog
-  * Sprint Review Meeting
-  * Sprint Retrospective Meeting
-  * Documentacion
+Welcome to the **FiNext** project documentation. Here you will find all the relevant information about planning, development, and project tracking.
+
+---
+
+## 📌 Overview
+
+- 📖 **Project Definition and Introduction**
+- 📅 [**Calendar**](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/FiNext/Calendar)
+- 📂 **Documentation**
+- 🏃 **Sprints**
+
+---
+
+## 🏃‍♂️ Sprint Planning
+
+### 🔰 Sprint 0 — SCRUM Master: *Edu*
+
+| 📋 Item | 🔗 Link |
+|--------|--------|
+| Daily Meetings | [View](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/FiNext/DailyMeetings) |
+| Product Backlog | [View](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/FiNext/%60Product-Backlog) |
+| Sprint Review | Pending |
+| Sprint Retrospective | Pending |
+| Documentation | Pending |
+
+---
+
+### 🚧 Sprint 1 — SCRUM Master: *Edu*
+
+| 📋 Item | 🔗 Link |
+|--------|--------|
+| Daily Meetings | Pending |
+| Product Backlog | Pending |
+| Sprint Review | Pending |
+| Sprint Retrospective | Pending |
+| Documentation | Pending |
+
+---
+
+### ⚙️ Sprint 2 — SCRUM Master: *Marc*
+
+| 📋 Item | 🔗 Link |
+|--------|--------|
+| Daily Meetings | Pending |
+| Product Backlog | Pending |
+| Sprint Review | Pending |
+| Sprint Retrospective | Pending |
+| Documentation | Pending |
+
+---
+
+### 🧠 Sprint 3 — SCRUM Master: *Jeremy*
+
+| 📋 Item | 🔗 Link |
+|--------|--------|
+| Daily Meetings | Pending |
+| Product Backlog | Pending |
+| Sprint Review | Pending |
+| Sprint Retrospective | Pending |
+| Documentation | Pending |
+
+---
+
+## 📚 Documentation
+
+All technical and functional project documentation will be collected here.
+
+---
