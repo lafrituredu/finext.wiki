@@ -22,7 +22,7 @@ Welcome to the **FiNext** project documentation. Here you will find all the rele
 
 | :clipboard: Item | :link: Link |
 |------------------|-------------|
-| Daily Meetings | [View](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/FiNext/DailyMeetings) |
+| Daily Meetings | [View](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/FiNext/DailyMeetings0) |
 | Product Backlog | [View](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/FiNext/%60Product-Backlog) |
 | Sprint Review | Pending |
 | Sprint Retrospective | Pending |
