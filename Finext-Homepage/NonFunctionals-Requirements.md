@@ -1,5 +1,5 @@
 ---
-title: Finext Homepage/NonFunctionals Requirements
+title: NonFunctionals Requirements
 ---
 **Usabilidad**\
 La plataforma debe tener una interfaz clara y sencilla de entender.
