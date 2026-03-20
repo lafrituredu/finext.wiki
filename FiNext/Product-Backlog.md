@@ -43,7 +43,7 @@ CU11 - As a self-employed user, I want to view my tax data grouped by quarter.
 ---
 
 **Reports**\
-[CU12 - As a user, I want to generate PDF reports with income and expense charts.]
+[[CU12 - As a user, I want to generate PDF reports with income and expense charts.]]
 
 ---
 
