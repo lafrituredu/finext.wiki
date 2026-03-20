@@ -9,7 +9,7 @@ Short descriptions of a feature from the user’s perspective, explaining what t
 
 A description of how a user interacts with a system to achieve a specific goal, outlining the steps involved.
 
-# :chart_with_upwards_trend:Use Case Diagram
+# 📋Use Case Diagram
 
 A visual representation of the system showing users (actors) and their interactions with different use cases.
 
