@@ -9,7 +9,7 @@ T3-UserCases Diagram
 
 # User Stories
 **Login/Register**\
-CU00 - As a user, I want to be ablo to login/logout so that I can enter to the platform.
+CU00 - As a user, I want to be able to login/logout so that I can enter to the platform.
 
 **Income and Expense Management**\
 CU01 - As a user, I want to record income so that I can track my money.\
