@@ -9,7 +9,7 @@ Welcome to the **FiNext** project documentation. Here you will find all the rele
 
 ## :pushpin: Proyect
 
-- :book: **Project Definition and Introduction**
+- :book: [**Project Definition and Introduction**](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/FiNext/Definition)
 - :date: [**Calendar**](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/FiNext/Calendar)
 - :open_file_folder: **Documentation**
 - :runner: **Sprints**
@@ -18,7 +18,7 @@ Welcome to the **FiNext** project documentation. Here you will find all the rele
 
 ## :man_running: Sprint Planning
 
-### 🔴 Sprint 0 — SCRUM Master: _Edu_
+### :red_circle: Sprint 0 — SCRUM Master: _Edu_
 
 | :clipboard: Item | :link: Link |
 |------------------|-------------|
@@ -30,7 +30,7 @@ Welcome to the **FiNext** project documentation. Here you will find all the rele
 
 ---
 
-### ⚪ Sprint 1 — SCRUM Master: _Edu_
+### :white_circle: Sprint 1 — SCRUM Master: _Edu_
 
 | :clipboard: Item | :link: Link |
 |------------------|-------------|
@@ -42,7 +42,7 @@ Welcome to the **FiNext** project documentation. Here you will find all the rele
 
 ---
 
-### ⚪ Sprint 2 — SCRUM Master: _Marc_
+### :white_circle: Sprint 2 — SCRUM Master: _Marc_
 
 | :clipboard: Item | :link: Link |
 |------------------|-------------|
@@ -54,7 +54,7 @@ Welcome to the **FiNext** project documentation. Here you will find all the rele
 
 ---
 
-### ⚪ Sprint 3 — SCRUM Master: _Jeremy_
+### :white_circle: Sprint 3 — SCRUM Master: _Jeremy_
 
 | :clipboard: Item | :link: Link |
 |------------------|-------------|
@@ -63,3 +63,4 @@ Welcome to the **FiNext** project documentation. Here you will find all the rele
 | Sprint Review | Pending |
 | Sprint Retrospective | Pending |
 | Documentation | Pending |
+
