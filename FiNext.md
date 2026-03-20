@@ -11,7 +11,7 @@ Welcome to the **FiNext** project documentation. Here you will find all the rele
 
 - :book: [**Project Definition and Introduction**](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/FiNext/Definition)
 - :date: [**Calendar**](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/FiNext/Calendar)
-- :open_file_folder: **Documentation**
+- :open_file_folder: [**Documentation**](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/FiNext/Documentation)
 - :runner: **Sprints**
 
 ---
