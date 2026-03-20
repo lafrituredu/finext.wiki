@@ -5,7 +5,7 @@ title: Product Backlog
 
 Short descriptions of a feature from the user’s perspective, explaining what they want to do and why (focused on value).
 
-# ✨Use Case
+# :sparkles:Use Case
 
 A description of how a user interacts with a system to achieve a specific goal, outlining the steps involved.
 
