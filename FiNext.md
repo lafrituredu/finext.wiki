@@ -1,10 +1,7 @@
 ---
 title: FiNext Homepage
 ---
-## 
-<p align="center">
-  <img src="uploads/12a5ffdccb2dd76e10030a3d99b79e2d/FiNextLogo.png" alt="Mi Logo" width="127" height="127"/>
-</p>
+## ![FiNextLogo.png](uploads/310f469ae9c8cca16ea5579d29f28e16/FiNextLogo.png){width=90 height=91}
 
 # FiNext - Project Wiki
 
