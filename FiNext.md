@@ -1,9 +1,7 @@
 ---
 title: FiNext Homepage
 ---
-## ![FiNextLogo.png](uploads/310f469ae9c8cca16ea5579d29f28e16/FiNextLogo.png){width=90 height=91}
-
-# FiNext - Project Wiki
+## ![FiNextLogo.png](uploads/310f469ae9c8cca16ea5579d29f28e16/FiNextLogo.png){width=29 height=29} FiNext - Project Wiki
 
 Welcome to the **FiNext** project documentation. Here you will find all the relevant information about planning, development, and project tracking.
 
