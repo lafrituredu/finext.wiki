@@ -2,10 +2,11 @@
 title: FiNext Homepage
 ---
 ## 
+<p align="center">
+  <img src="uploads/12a5ffdccb2dd76e10030a3d99b79e2d/FiNextLogo.png" alt="Mi Logo" width="127" height="127"/>
+</p>
 
-###########################################################![FiNextLogo.png](uploads/12a5ffdccb2dd76e10030a3d99b79e2d/FiNextLogo.png){width=127 height=127} 
-
-#                                             FiNext - Project Wiki
+# FiNext - Project Wiki
 
 Welcome to the **FiNext** project documentation. Here you will find all the relevant information about planning, development, and project tracking.
 
