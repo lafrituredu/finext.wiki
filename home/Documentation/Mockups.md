@@ -1,6 +1,8 @@
 # :homes: Home
 
-:sunny:**Bright** /:crescent_moon:**Dark** view of the app home
+:sunny:**Bright** /:crescent_moon:**Dark** view of the app home 
+
+_(The blank spaces are content that will be added once the app is developed)._
 
 ---
 
@@ -20,8 +22,8 @@
 
 :iphone: Tablet Portrait
 
- ![Tablet_Portrait - FiNextDashboard.png](uploads/09aae35d140ae157314f96419d48e7dd/Tablet_Portrait_-_FiNextDashboard.png){width="352" height="600"}
+![Tablet_Portrait - FiNextDashboard.png](uploads/09aae35d140ae157314f96419d48e7dd/Tablet_Portrait_-_FiNextDashboard.png){width="352" height="600"}
 
 :iphone: Mobile Phone
 
- ![Móvil - FiNextDashboard.png](uploads/94314ed4a23cfccf7ec454db4fb1d519/M%C3%B3vil_-_FiNextDashboard.png){width="169" height="600"}
+![Móvil - FiNextDashboard.png](uploads/94314ed4a23cfccf7ec454db4fb1d519/M%C3%B3vil_-_FiNextDashboard.png){width="169" height="600"}
