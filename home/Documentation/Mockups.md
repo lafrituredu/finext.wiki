@@ -1,8 +1,8 @@
 # :homes: Home
 
-:sunny:**Bright** /:crescent_moon:**Dark** view of the app home 
+:sunny:**Bright** /:crescent_moon:**Dark** view of the app home
 
-_(The blank spaces are content that will be added once the app is developed)._
+_(The blank spaces are content that will be added once the app is developed, the current images also will be replaced at the final version)._
 
 ---
 
