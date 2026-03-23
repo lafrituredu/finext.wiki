@@ -12,12 +12,16 @@
 
 ---
 
-![FiNextDashboard - Dektop.png](uploads/52203d5ae05ffc6fbd199407bc2c147c/FiNextDashboard_-_Dektop.png){width="900" height="507"}
+:desktop: Desktop ![FiNextDashboard - Dektop.png](uploads/52203d5ae05ffc6fbd199407bc2c147c/FiNextDashboard_-_Dektop.png){width="900" height="507"}
 
-![FiNextDashboard - Desktop2.png](uploads/bc5c0e11540e0dbac8c64118a995389d/FiNextDashboard_-_Desktop2.png){width="844" height="600"}
+:computer: Desktop ![FiNextDashboard - Desktop2.png](uploads/bc5c0e11540e0dbac8c64118a995389d/FiNextDashboard_-_Desktop2.png){width="844" height="600"}
 
-![Tablet_Landscape - FiNextDashboard.png](uploads/d3bc64f211830933cf9c29a237754fbb/Tablet_Landscape_-_FiNextDashboard.png){width="660" height="600"}
+:iphone: Tablet Landscape ![Tablet_Landscape - FiNextDashboard.png](uploads/d3bc64f211830933cf9c29a237754fbb/Tablet_Landscape_-_FiNextDashboard.png){width="660" height="600"}
 
-![Tablet_Portrait - FiNextDashboard.png](uploads/09aae35d140ae157314f96419d48e7dd/Tablet_Portrait_-_FiNextDashboard.png){width=352 height=600}
+:iphone: Tablet Portrait
 
-![Móvil - FiNextDashboard.png](uploads/94314ed4a23cfccf7ec454db4fb1d519/M%C3%B3vil_-_FiNextDashboard.png){width=169 height=600}
+ ![Tablet_Portrait - FiNextDashboard.png](uploads/09aae35d140ae157314f96419d48e7dd/Tablet_Portrait_-_FiNextDashboard.png){width="352" height="600"}
+
+:iphone: Mobile Phone
+
+ ![Móvil - FiNextDashboard.png](uploads/94314ed4a23cfccf7ec454db4fb1d519/M%C3%B3vil_-_FiNextDashboard.png){width="169" height="600"}
