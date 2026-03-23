@@ -5,7 +5,7 @@ title: Product Backlog
 
 Short descriptions of a feature from the user’s perspective, explaining what they want to do and why (focused on value).
 
-# :sparkles: Use Case
+# :sparkles: [Use Case](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/home/Product-Backlog/UseCases)
 
 A description of how a user interacts with a system to achieve a specific goal, outlining the steps involved.
 
