@@ -1,21 +1,19 @@
 🧾 MODELO RELACIONAL
-
 👤 USER (tabla principal + jerarquía)
 USER(
-
-  id INT,
+id INT,
 username VARCHAR(50),
-  email VARCHAR(100),
-  password VARCHAR(100),
-  fullname VARCHAR(100),
-  phone_number VARCHAR(20),
-  PRIMARY KEY(id)
+email VARCHAR(100),
+password VARCHAR(100),
+fullname VARCHAR(100),
+phone_number VARCHAR(20),
+PRIMARY KEY(id)
 )
 🧑‍💼 GESTOR (hereda de USER)
 GESTOR(
-  id INT,
-  PRIMARY KEY(id),
-  FOREIGN KEY(id) REFERENCES USER(id)
+id INT,
+PRIMARY KEY(id),
+FOREIGN KEY(id) REFERENCES USER(id)
 )
 🧑‍🔧 AUTONOMO (hereda de USER)
 AUTONOMO(
