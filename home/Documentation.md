@@ -1,6 +1,6 @@
-# Wireframes
+# :pencil: Wireframes
 
-# Mockups
+# :paintbrush: [Mockups](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/home/Documentation/Mockups)
 
 # :oil: Database
 
