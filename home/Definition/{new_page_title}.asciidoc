@@ -98,20 +98,17 @@ Crear una herramienta **simple pero potente**, pensada para el usuario real, no 
 - Enfoque claro en **simplicidad** 
 - Nicho bien definido 
 - Integración de **finanzas + fiscalidad** 
-- Alta escalabilidad (modelo **SaaS**) 
+- Alta escalabilidad
 
 ## 🔴 Debilidades (internas)
 - Necesidad de datos fiables para cálculos fiscales
 - Competencia ya posicionada
-- Alta dependencia del diseño (**UX/UI**)
 - Falta de confianza inicial del usuario
 
 ## 🟡 Oportunidades (externas)
 - Crecimiento de autónomos
 - Digitalización financiera
 - Baja educación financiera → alta demanda
-- Integración con bancos (**Open Banking**)
-- Expansión internacional futura
 
 ## ⚫ Amenazas (externas)
 - Competidores fintech consolidados
