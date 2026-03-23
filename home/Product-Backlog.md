@@ -5,11 +5,11 @@ title: Product Backlog
 
 Short descriptions of a feature from the user’s perspective, explaining what they want to do and why (focused on value).
 
-# :sparkles: Use Case
+# :sparkles: User Case
 
 A description of how a user interacts with a system to achieve a specific goal, outlining the steps involved.
 
-# :clipboard: Use Case Diagram
+# :clipboard: User Case Diagram
 
 A visual representation of the system showing users (actors) and their interactions with different use cases.
 
