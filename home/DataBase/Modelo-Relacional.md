@@ -1,8 +1,10 @@
 🧾 MODELO RELACIONAL
+
 👤 USER (tabla principal + jerarquía)
 USER(
+
   id INT,
-  username VARCHAR(50),
+username VARCHAR(50),
   email VARCHAR(100),
   password VARCHAR(100),
   fullname VARCHAR(100),
