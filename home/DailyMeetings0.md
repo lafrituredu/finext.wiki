@@ -21,17 +21,17 @@ title: "\U0001F4C5 Daily Meetings [Sprint 0]"
 
 | Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
 |--------|----------------------------------------|-----------------------------|-----------------------------------------|
-| Eduardo Rubio |  |  |  |
-| Jeremy Intriago |  |  |  |
-| Marc Gilvert |  |  |  |
+| Eduardo Rubio | Acabar el diagrama ER (Esta en revision), actualizar la wiki del gitlab y acabar la vista home y la guia de estilos. | Avanzar con el diagrama de casos de uso | No |
+| Jeremy Intriago | Acabar el diagrama ER (Esta en revision) y avanzar en el product backlog | Avanzar con el diagrama de casos de uso | No |
+| Marc Gilvert | Acabar el diagrama ER (Esta en revision) y el modelo relacional | Ternminar mockups y wireframes | No |
 
 ## **20/03/2026**
 
 | Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
 |--------|----------------------------------------|-----------------------------|-----------------------------------------|
-| Eduardo Rubio |  |  |  |
-| Jeremy Intriago |  |  |  |
-| Marc Gilvert |  |  |  |
+| Eduardo Rubio | Estuve trabajando en la vista home y comenzamos el diagrama ER | Trabajar en el diagrama ER y i si tengo tiempo continuar con el home | No |
+| Jeremy Intriago | Acabo el mockup del "dashboard" y comenzo el diagrama ER | Trabajar en el diagrama ER y avanzar en el product backlog | No |
+| Marc Gilvert | Mockups del login, y register | Trabajar en el diagrama ER y hacer el modelo relacional | No |
 
 ## **19/03/2026**
 
