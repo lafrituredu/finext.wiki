@@ -8,7 +8,7 @@ T3-UserCases Diagram
 
 ### **Login/Register**
 
-UC00 - As a user, I want to be able to login/logout so that I can enter to the platform.
+UC00 - As a Guest, I want to be able to login/logout so that I can enter to the platform.
 
 ### **Income and Expense Management**
 
