@@ -6,10 +6,12 @@ T3-UserCases Diagram
 
 # User Stories
 
-**Login/Register**\
+### **Login/Register**
+
 UC00 - As a user, I want to be able to login/logout so that I can enter to the platform.
 
-**Income and Expense Management**\
+### **Income and Expense Management**
+
 UC01 - As a user, I want to record income so that I can track my money.
 
 UC02 - As a user, I want to record expenses so that I can know how much I spend each month.
@@ -18,28 +20,31 @@ UC03 - As a user, I want to assign categories to my expenses so that I can bette
 
 ---
 
-**Cash Flow**\
+## **Cash Flow**
+
 UC04 - As a user, I want to visualize my monthly cash flow so that I know how much money I have left.
 
 UC05 - As a user, I want to see my cash flow over the last 3, 6, and 12 months so that I can analyze my financial evolution.
 
 ---
 
-**Recurring Expenses**\
+### **Recurring Expenses**
+
 UC06 - As a user, I want to create monthly recurring expenses so that they are automatically added each month.
 
 UC07 - As a user, I want to manage non-recurring expenses so that I can record one-time payments.
 
 ---
 
-**Financial Goals**\
+### **Financial Goals**
+
 UC08 - As a user, I want to create financial goals with a target amount and deadline.
 
 UC09 - As a user, I want to track the progress of my goals so that I know how close I am to achieving them.
 
 ---
 
-**Tax Features for Self-Employed Users**
+### **Tax Features for Self-Employed Users**
 
 UC10 - As a self-employed user, I want to estimate taxes such as VAT and income tax.
 
@@ -47,13 +52,13 @@ UC11 - As a self-employed user, I want to view my tax data grouped by quarter.
 
 ---
 
-**Reports**
+### **Reports**
 
 UC12 - As a user, I want to generate PDF reports with income and expense charts.
 
 ---
 
-**Role Management**
+### **Role Management**
 
 UC13 - As a manager, I want to manage client accounts.
 
