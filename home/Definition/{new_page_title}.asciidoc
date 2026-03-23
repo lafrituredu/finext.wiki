@@ -1,13 +1,13 @@
 ---
 title: Investigació sector productiu
 ---
-🧠 Market Analysis \
+🧠 Market Analysis 
 
-Actualmente, una gran parte de la población en España —especialmente autónomos, freelancers y pequeños profesionales— presenta dificultades para gestionar correctamente sus finanzas personales y profesionales. \
+Actualmente, una gran parte de la población en España —especialmente autónomos, freelancers y pequeños profesionales— presenta dificultades para gestionar correctamente sus finanzas personales y profesionales. 
 
-Este problema se debe a varios factores: \
+Este problema se debe a varios factores: 
 
-Fragmentación de herramientas: muchas personas utilizan varias apps (banco, Excel, gestoría), lo que dificulta tener una visión global. \
+Fragmentación de herramientas: muchas personas utilizan varias apps (banco, Excel, gestoría), lo que dificulta tener una visión global. 
 Complejidad de las soluciones existentes: herramientas de contabilidad profesional están diseñadas para empresas medianas o grandes, no para usuarios individuales. \
 Falta de educación financiera práctica: según el Banco de España, el nivel medio es moderado-bajo. \
 Gestión fiscal complicada: conceptos como IVA, IRPF o cuotas de autónomos generan confusión y errores frecuentes. \
