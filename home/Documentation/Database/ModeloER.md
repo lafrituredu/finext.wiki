@@ -1,0 +1,1 @@
+![image.png](uploads/dd80c19cac4f339b6ef8f537ebe64e44/image.png){width=889 height=543}
