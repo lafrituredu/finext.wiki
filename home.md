@@ -18,6 +18,8 @@ Welcome to the **FiNext** project documentation. Here you will find all the rele
 
 ## :man_running: Sprint Planning
 
+---
+
 ### :red_circle: Sprint 0 — SCRUM Master: _Edu_
 
 | :clipboard: Item | :link: Link |
@@ -63,6 +65,8 @@ Welcome to the **FiNext** project documentation. Here you will find all the rele
 | Sprint Review | Pending |
 | Sprint Retrospective | Pending |
 | Documentation | Pending |
+
+---
 
 * Sprint states
 
