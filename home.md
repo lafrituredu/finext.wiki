@@ -64,3 +64,10 @@ Welcome to the **FiNext** project documentation. Here you will find all the rele
 | Sprint Retrospective | Pending |
 | Documentation | Pending |
 
+* Sprint states
+
+  :white_circle:_TODO_
+
+  :red_circle:_Current_
+
+  :green_circle:_Completed_
