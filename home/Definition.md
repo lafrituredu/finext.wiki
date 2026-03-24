@@ -6,41 +6,27 @@ The platform also supports basic tax estimation and financial organization, maki
 
 ## Key Features
 
-- **Income & Expense Tracking:**  
+- **Income & Expense Tracking:**\
   Users can register income and both fixed and variable expenses, with automatic monthly updates for recurring costs.
-
-- **Cash Flow Visualization:**  
-  Clear overview of financial status with monthly cash flow and historical views (3, 6, and 12 months).
-
-- **Expense Management:**  
+- **Cash Flow Visualization:**\
+  Clear overview of financial status with monthly cash flow and historical views (3, 6, 9 and 12 months).
+- **Expense Management:**\
   Categorize expenses, mark them as personal or professional, and identify tax-deductible costs.
-
-- **Financial Goals:**  
+- **Financial Goals:**\
   Set savings goals with deadlines and track progress, with feedback on whether they are achievable.
+- **Reports & Export:**\
+  Generate simple financial reports with visual graphs and export data in PDF.
+- **Tax Estimation (Spain-focused):**\
+  Estimate taxes such as VAT (IVA) and income tax, with suggested reserves and quarterly organization.
+- **Recurring expenses:**\
+  Define recurring expenses to improve financial organization.
 
-- **Reports & Export:**  
-  Generate simple financial reports with visual graphs and export data in formats like CSV or PDF.
+## 1. **Market Analysis**
 
-- **Tax Estimation (Spain-focused):**  
-  Estimate taxes such as VAT and income tax, with suggested reserves and quarterly organization.
+Currently, many individuals, freelancers, and small professionals struggle to manage their personal and business finances effectively. Existing tools are often complex and usually geared toward large companies.\
+The main issue is the lack of a simple tool that clearly shows personal cash flow while also helping to account for tax-related aspects such as VAT, income tax, or self-employment contributions.
 
-- **Basic Intelligence:**  
-  Detect recurring expenses and suggest automation to improve financial organization.
-
-## Smart Financial System
-
-One of FiNext’s key strengths is how it transforms financial data into actionable insights.
-
-The platform continuously analyzes user activity, such as income patterns, recurring expenses, and cash flow trends. Based on this data, FiNext can:
-
-- Detect recurring expenses and suggest converting them into fixed monthly costs  
-- Provide feedback on financial goals based on real cash flow  
-- Recommend how much money to reserve for taxes  
-- Offer warnings and reminders for important financial events  
-
-This system helps users make better decisions without needing advanced financial knowledge.
-
-## Our Goal
+## **2. Project description and motivation**
 
 We aim to create a simple, clear, and powerful financial management platform that empowers people to understand and improve their financial lives.
 
