@@ -28,7 +28,8 @@
   user_id INT,\
   birth_date DATE,\
   modulo_iva DECIMAL(5,2),\
-  civil_state VARCHAR(50),\
+  civil_state ENUM('soltero','casado','divorciado',
+'separado','viudo','pareja_de_hecho'),\
   company VARCHAR(100),\
   irpf DECIMAL(5,2),\
   PRIMARY KEY(user_id),\
@@ -40,12 +41,12 @@
 ### GOALS
 (\
   id INT,\
+  user_id INT,\
   name VARCHAR(100),\
-  target_amount DECIMAL(10,2),\
+  target_amount INT,\
   start_date DATE,\
   end_date DATE,\
   completed BOOLEAN,\
-  user_id INT,\
   PRIMARY KEY(id),\
   FOREIGN KEY(user_id) REFERENCES USER(id)\
 )
@@ -66,6 +67,8 @@
 ### TRANSACTION
 (\
   id INT,\
+  user_id INT,\
+  category_id INT,\
   name VARCHAR(100),\
   date DATE,\
   type ENUM('income','expense'),\
@@ -75,11 +78,9 @@
   client VARCHAR(100),\
   description TEXT,\
   payment_method VARCHAR(50),\
-  status VARCHAR(50),\
+  status BOOLEAN,\
   recurrent BOOLEAN,\
   recurrent_timer VARCHAR(50),\
-  user_id INT,\
-  category_id INT,\
   PRIMARY KEY(id),\
   FOREIGN KEY(user_id) REFERENCES USER(id),\
   FOREIGN KEY(category_id) REFERENCES TRANSACTION_CATEGORY(id)\
