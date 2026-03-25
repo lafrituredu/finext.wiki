@@ -1,5 +1,5 @@
- USER
-USER(
+ **USER**
+(
   id INT,
   username VARCHAR(50) UNIQUE,
   email VARCHAR(100) UNIQUE,
@@ -9,14 +9,14 @@ USER(
   rol VARCHAR(20),
   PRIMARY KEY(id)
 )
- GESTOR (especialización de USER)
-GESTOR(
+ **GESTOR** (especialización de USER)
+(
   user_id INT,
   PRIMARY KEY(user_id),
   FOREIGN KEY(user_id) REFERENCES USER(id)
 )
- AUTONOMO (especialización de USER)
-AUTONOMO(
+ **AUTONOMO **(especialización de USER)
+(
   user_id INT,
   birth_date DATE,
   modulo_iva DECIMAL(5,2),
@@ -26,11 +26,11 @@ AUTONOMO(
   PRIMARY KEY(user_id),
   FOREIGN KEY(user_id) REFERENCES USER(id)
 )
- GOALS
+ **GOALS**
 
  Relación USER (1) — (N) GOALS (Create)
 
-GOALS(
+(
   id INT,
   name VARCHAR(100),
   target_amount DECIMAL(10,2),
@@ -41,24 +41,24 @@ GOALS(
   PRIMARY KEY(id),
   FOREIGN KEY(user_id) REFERENCES USER(id)
 )
- TRANSACTION_CATEGORY
+ **TRANSACTION_CATEGORY**
 
  Relación USER (1) — (N) CATEGORY (Create)
 
-TRANSACTION_CATEGORY(
+(
   id INT,
   name VARCHAR(100),
   user_id INT,
   PRIMARY KEY(id),
   FOREIGN KEY(user_id) REFERENCES USER(id)
 )
- TRANSACTION
+ **TRANSACTION**
 
  Relaciones:
 
 USER (1:N) → Make
 CATEGORY (1:N) → Assign
-TRANSACTION(
+(
   id INT,
   name VARCHAR(100),
   date DATE,
