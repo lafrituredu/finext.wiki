@@ -1,4 +1,4 @@
-# :pencil: Wireframes
+# :pencil: [Wireframes](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/home/Documentation/Wireframes)
 
 # :paintbrush: [Mockups](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/home/Documentation/Mockups)
 
