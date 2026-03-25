@@ -6,7 +6,7 @@ title: "\U0001F4C5 Daily Meetings [Sprint 0]"
 | Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
 |--------|----------------------------------------|-----------------------------|-----------------------------------------|
 | Eduardo Rubio | Revisar la db y la wiki con la Isabel | Revisar la db modelo ER y dejar el product backlog terminado | No |
-| Jeremy Intriago | Revisar la db y la wiki con la Isabel | Revisar casos de uso | No |
+| Jeremy Intriago | Revisar la db y la wiki con la Isabel | Revisar casos de uso | La charla de hoy quita tiempo de trabajo |
 | Marc Gilvert | Revisar la db y la wiki con la Isabel | Hacer el wireframe de login y register y rehacer el modelo relacional con los nuevos cambios | No |
 
 ## 24/03/2026
