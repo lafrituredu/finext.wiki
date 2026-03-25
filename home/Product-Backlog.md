@@ -9,7 +9,7 @@ Short descriptions of a feature from the user’s perspective, explaining what t
 
 A description of how a user interacts with a system to achieve a specific goal, outlining the steps involved.
 
-# :clipboard: Use Case Diagram
+# :clipboard: [Use Case Diagram](http://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/home/Product-Backlog/UseCaseDiagram)
 
 A visual representation of the system showing users (actors) and their interactions with different use cases.
 
