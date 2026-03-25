@@ -1,65 +1,64 @@
-# Analysis n Design Tasks TODO
+# **User Stories**
 
-T1-DB M-ER Design \
-T2-Mockup/Wireframes Design \
-T3-UserCases Diagram
-
-# User Stories
-
-### **Login/Register**
-
-**UC00** - As a Guest, I want to be able to login/logout so that I can enter to the platform.
-
-### **Income and Expense Management**
-
-**UC01** - As a user, I want to record income so that I can track my money.
-
-**UC02** - As a user, I want to record expenses so that I can know how much I spend each month.
-
-**UC03** - As a user, I want to assign categories to my expenses so that I can better understand my spending.
+**Guest** (non-logged-in user who can only view the public section)\
+**User** (registered and logged-in user)\
+**Freelancer** (specialized type of user)\
+**Manager** (specialized type of user)
 
 ---
 
-## **Cash Flow**
+### **Frontend**
 
-**UC04** - As a user, I want to visualize my monthly cash flow so that I know how much money I have left.
-
-**UC05** - As a user, I want to see my cash flow over the last 3, 6, and 12 months so that I can analyze my financial evolution.
+**UC01** - As a Guest, I want to view the Home page to see its content.\
+**UC02** - As a Guest, I want to view the About Us page to see its content.\
+**UC03** - As a Guest, I want to view the Login/Register page to see its content and sign up.\
+**UC04** - As a Guest, I want to view the terms and privacy policy.
 
 ---
 
-### **Recurring Expenses**
+### **Login / Registration**
 
-**UC06** - As a user, I want to create monthly recurring expenses so that they are automatically added each month.
+**UC05** - As a Guest, I want to be able to register so I can access the platform.\
+**UC06** - As a Guest, I want to be able to log in so I can access the platform.\
+**UC07** - As a Guest, I want to recover my password if I forget it so I can access the platform.\
+**UC08** - As a logged-in User, I want to log out.
 
-**UC07** - As a user, I want to manage non-recurring expenses so that I can record one-time payments.
+---
+
+### **Cash Flow and Income/Expense Management**
+
+**UC09** - As a User, I want to view my monthly cash flow to know how much money I have left.\
+**UC10** - As a User, I want to see my goals to track my progress.\
+**UC11** - As a User, I want to view the transaction form to create income or expenses.\
+**UC12** - As a User, I want to view the recurring transactions form to create recurring income or expenses.\
+**UC13** - As a User, I want to record income to keep track of my money.\
+**UC14** - As a User, I want to record expenses to know how much I spend each month.\
+**UC15** - As a User, I want to assign categories to my expenses to better understand where my money goes.
 
 ---
 
 ### **Financial Goals**
 
-**UC08** - As a user, I want to create financial goals with a target amount and deadline.
-
-**UC09** - As a user, I want to track the progress of my goals so that I know how close I am to achieving them.
+**UC16** - As a User, I want to create financial goals with a target amount and a deadline.\
+**UC17** - As a User, I want to track the progress of my goals to know how close I am to achieving them.
 
 ---
 
-### **Tax Features for Self-Employed Users**
+### **Tax Features for Freelancers**
 
-**UC10** - As a self-employed user, I want to estimate taxes such as VAT and income tax.
-
-**UC11** - As a self-employed user, I want to view my tax data grouped by quarter.
+**UC18** - As a Freelancer User, I want to estimate taxes such as VAT and income tax.\
+**UC19** - As a Freelancer User, I want to view my tax data grouped by quarters.
 
 ---
 
 ### **Reports**
 
-**UC12** - As a user, I want to generate PDF reports with income and expense charts.
+**UC20** - As a User, I want to generate PDF reports with income and expense charts.
 
 ---
 
 ### **Role Management**
 
-**UC13** - As a manager, I want to manage client accounts.
-
-**UC14** - As a user, I want to invite a manager to my account.
+**UC21** - As a Manager, I want to request access to client accounts so I can manage them.\
+**UC22** - As a Manager, I want to manage client accounts on their behalf.\
+**UC23** - As a User, I want to approve a manager for my account so they can handle my cash flow.
