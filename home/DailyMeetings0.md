@@ -5,17 +5,17 @@ title: "\U0001F4C5 Daily Meetings [Sprint 0]"
 
 | Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
 |--------|----------------------------------------|-----------------------------|-----------------------------------------|
-| Eduardo Rubio |  |  |  |
-| Jeremy Intriago |  |  |  |
-| Marc Gilvert |  |  |  |
+| Eduardo Rubio | Revisar la db y la wiki con la Isabel | Revisar la db modelo ER y dejar el product backlog terminado | No |
+| Jeremy Intriago | Revisar la db y la wiki con la Isabel | Revisar casos de uso | No |
+| Marc Gilvert | Revisar la db y la wiki con la Isabel | Hacer el wireframe de login y register y rehacer el modelo relacional con los nuevos cambios | No |
 
 ## 24/03/2026
 
 | Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
 |--------|----------------------------------------|-----------------------------|-----------------------------------------|
-| Eduardo Rubio |  |  |  |
-| Jeremy Intriago |  |  |  |
-| Marc Gilvert |  |  |  |
+| Eduardo Rubio | Revisar y mejorar diagrama de casos de uso | Escuchar la charla de videojuegos y revisar la db con la Isabel | La charla quita horas de trabajo |
+| Jeremy Intriago | Revisar y mejorar diagrama de casos de uso | Escuchar la charla de videojuegos y revisar la db con la Isabel | La charla quita horas de trabajo |
+| Marc Gilvert | Terminar el mockup de login y register | Escuchar la charla de videojuegos y revisar la db con la Isabel | La charla quita horas de trabajo |
 
 ## **23/03/2026**
 
