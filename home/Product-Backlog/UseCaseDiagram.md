@@ -1,0 +1,1 @@
+![Use_cases_diagram.png](uploads/947c6a80449fe143f191d8bdb98a3f62/Use_cases_diagram.png){width=786 height=1114}
