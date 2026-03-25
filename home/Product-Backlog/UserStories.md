@@ -7,58 +7,91 @@
 
 ---
 
-### **Frontend**
+### **Access and Navigation**
 
-**UC01** - As a Guest, I want to view the Home page to see its content.\
-**UC02** - As a Guest, I want to view the About Us page to see its content.\
-**UC03** - As a Guest, I want to view the Login/Register page to see its content and sign up.\
-**UC04** - As a Guest, I want to view the terms and privacy policy.
+**UH01**\
+As a visitor, I want to access the home page so I can understand what the application offers.
+
+**UH02**\
+As a visitor, I want to access the “About Us” section to learn about the purpose of the application.
+
+**UH03**\
+As a visitor, I want to access the “Contact Us” section to get in touch with the team.
+
+**UH04**\
+As a visitor, I want to access the registration and login page so I can create an account or access the platform.
+
+**UH05**\
+As a visitor, I want to review the privacy policy and terms of use to understand the legal conditions.
 
 ---
 
-### **Login / Registration**
+### **Authentication**
 
-**UC05** - As a Guest, I want to be able to register so I can access the platform.\
-**UC06** - As a Guest, I want to be able to log in so I can access the platform.\
-**UC07** - As a Guest, I want to recover my password if I forget it so I can access the platform.\
-**UC08** - As a logged-in User, I want to log out.
+**UH06**\
+As a visitor, I want to sign up by providing my details so I can access the platform.
+
+**UH07**\
+As a user, I want to log in with my credentials so I can access my account.
+
+**UH08**\
+As a user, I want to recover my password in case I forget it so I can regain access to my account.
+
+**UH09**\
+As an authenticated user, I want to log out to protect my account.
 
 ---
 
-### **Cash Flow and Income/Expense Management**
+### **Financial Management**
 
-**UC09** - As a User, I want to view my monthly cash flow to know how much money I have left.\
-**UC10** - As a User, I want to see my goals to track my progress.\
-**UC11** - As a User, I want to view the transaction form to create income or expenses.\
-**UC12** - As a User, I want to view the recurring transactions form to create recurring income or expenses.\
-**UC13** - As a User, I want to record income to keep track of my money.\
-**UC14** - As a User, I want to record expenses to know how much I spend each month.\
-**UC15** - As a User, I want to assign categories to my expenses to better understand where my money goes.
+**UH10**\
+As a user, I want to view a monthly summary of my income and expenses so I can know my available balance.
+
+**UH11**\
+As a user, I want to record income and expenses so I can keep track of my finances.
+
+**UH12**\
+As a user, I want to define recurring transactions so I can automate the recording of periodic income or expenses.
+
+**UH13**\
+As a user, I want to categorize my expenses so I can better understand how I spend my money.
 
 ---
 
 ### **Financial Goals**
 
-**UC16** - As a User, I want to create financial goals with a target amount and a deadline.\
-**UC17** - As a User, I want to track the progress of my goals to know how close I am to achieving them.
+**UH14**\
+As a user, I want to create financial goals by defining an amount and a deadline so I can plan my savings.
+
+**UH15**\
+As a user, I want to track the progress of my goals so I know how much I have left to achieve them.
 
 ---
 
-### **Tax Features for Freelancers**
+### **Tax Features (Freelancers)**
 
-**UC18** - As a Freelancer User, I want to estimate taxes such as VAT and income tax.\
-**UC19** - As a Freelancer User, I want to view my tax data grouped by quarters.
+**UH16**\
+As a freelancer, I want to estimate my taxes (VAT and income tax) so I can anticipate my tax obligations.
+
+**UH17**\
+As a freelancer, I want to review my tax data grouped by quarters to simplify tax management.
 
 ---
 
 ### **Reports**
 
-**UC20** - As a User, I want to generate PDF reports with income and expense charts.
+**UH18**\
+As a user, I want to generate PDF reports with income and expense charts so I can analyze my financial situation.
 
 ---
 
 ### **Role Management**
 
-**UC21** - As a Manager, I want to request access to client accounts so I can manage them.\
-**UC22** - As a Manager, I want to manage client accounts on their behalf.\
-**UC23** - As a User, I want to approve a manager for my account so they can handle my cash flow.
+**UH19**\
+As a manager, I want to request access to client accounts so I can manage them.
+
+**UH20**\
+As a manager, I want to manage my clients’ finances so I can help them administer their money.
+
+**UH21**\
+As a user, I want to grant a manager access to my account so they can manage my finances.
