@@ -10,8 +10,6 @@
 
 #### **TRANSACTIONS** (id (PK), user_id (FK), category_id (FK), name, date, type, total_amount, iva_percent, client, description, payment_method, status, recurrent, recurrent_timer)
 
----
-
 ## Relaciones
 
 - USER 1:N GOALS \\
