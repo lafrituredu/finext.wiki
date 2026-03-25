@@ -1,7 +1,7 @@
 ## Modelo Relacional
 
 ### USER
-USER(\
+(\
   id INT,\
   username VARCHAR(50) UNIQUE,\
   email VARCHAR(100) UNIQUE,\
@@ -15,7 +15,7 @@ USER(\
 ---
 
 ### GESTOR
-GESTOR(\
+(\
   user_id INT,\
   PRIMARY KEY(user_id),\
   FOREIGN KEY(user_id) REFERENCES USER(id)\
@@ -24,7 +24,7 @@ GESTOR(\
 ---
 
 ### AUTONOMO
-AUTONOMO(\
+(\
   user_id INT,\
   birth_date DATE,\
   modulo_iva DECIMAL(5,2),\
@@ -38,7 +38,7 @@ AUTONOMO(\
 ---
 
 ### GOALS
-GOALS(\
+(\
   id INT,\
   name VARCHAR(100),\
   target_amount DECIMAL(10,2),\
@@ -53,7 +53,7 @@ GOALS(\
 ---
 
 ### TRANSACTION_CATEGORY
-TRANSACTION_CATEGORY(\
+(\
   id INT,\
   name VARCHAR(100),\
   user_id INT,\
@@ -64,7 +64,7 @@ TRANSACTION_CATEGORY(\
 ---
 
 ### TRANSACTION
-TRANSACTION(\
+(\
   id INT,\
   name VARCHAR(100),\
   date DATE,\
