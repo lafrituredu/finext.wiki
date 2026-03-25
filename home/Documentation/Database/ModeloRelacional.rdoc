@@ -1,4 +1,4 @@
-👤 USER
+ USER
 USER(
   id INT,
   username VARCHAR(50) UNIQUE,
@@ -9,13 +9,13 @@ USER(
   rol VARCHAR(20),
   PRIMARY KEY(id)
 )
-🧑‍💼 GESTOR (especialización de USER)
+ GESTOR (especialización de USER)
 GESTOR(
   user_id INT,
   PRIMARY KEY(user_id),
   FOREIGN KEY(user_id) REFERENCES USER(id)
 )
-🧑‍🔧 AUTONOMO (especialización de USER)
+ AUTONOMO (especialización de USER)
 AUTONOMO(
   user_id INT,
   birth_date DATE,
@@ -26,9 +26,9 @@ AUTONOMO(
   PRIMARY KEY(user_id),
   FOREIGN KEY(user_id) REFERENCES USER(id)
 )
-🎯 GOALS
+ GOALS
 
-👉 Relación USER (1) — (N) GOALS (Create)
+ Relación USER (1) — (N) GOALS (Create)
 
 GOALS(
   id INT,
@@ -41,9 +41,9 @@ GOALS(
   PRIMARY KEY(id),
   FOREIGN KEY(user_id) REFERENCES USER(id)
 )
-📂 TRANSACTION_CATEGORY
+ TRANSACTION_CATEGORY
 
-👉 Relación USER (1) — (N) CATEGORY (Create)
+ Relación USER (1) — (N) CATEGORY (Create)
 
 TRANSACTION_CATEGORY(
   id INT,
@@ -52,9 +52,9 @@ TRANSACTION_CATEGORY(
   PRIMARY KEY(id),
   FOREIGN KEY(user_id) REFERENCES USER(id)
 )
-💸 TRANSACTION
+ TRANSACTION
 
-👉 Relaciones:
+ Relaciones:
 
 USER (1:N) → Make
 CATEGORY (1:N) → Assign
