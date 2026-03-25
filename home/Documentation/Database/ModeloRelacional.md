@@ -73,7 +73,6 @@
   date DATE,\
   type ENUM('income','expense'),\
   total_amount DECIMAL(10,2),\
-  iva_incluido BOOLEAN,\
   iva_percent DECIMAL(5,2),\
   client VARCHAR(100),\
   description TEXT,\
