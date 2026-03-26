@@ -1,3 +1,5 @@
+# Modelo Relacional
+
 **USERS** (id (PK), username, email, password, full_name, phone_number, rol)
 
 **GESTORES** (user_id (PK+FK))
