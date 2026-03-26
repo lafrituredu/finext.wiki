@@ -36,26 +36,26 @@ We aim to create a simple, clear, and powerful financial management platform tha
 
 FiNext is built to remove complexity from personal finance, helping users make smarter decisions, stay organized, and confidently plan their future—whether they are individuals managing daily expenses or freelancers handling more complex financial responsibilities.
 
-# DAFO (Análisis estratégico)
+## **SWOT Analysis (Strategic Analysis)**
 
-## Fortalezas
+### **Strengths**
 
-* Enfoque claro en **simplicidad**
-* Integración de **finanzas + fiscalidad**
+* Clear focus on simplicity
+* Integration of finance + taxation
 
-## Debilidades
+### **Weaknesses**
 
-* Necesidad de datos fiables para cálculos fiscales
-* Competencia ya posicionada
+* Need for reliable data for tax calculations
+* Established competition already in the market
 
-## Oportunidades
+### **Opportunities**
 
-* Crecimiento de autónomos
-* Digitalización financiera
-* Baja educación financiera → alta demanda
+* Growth of self-employed workers
+* Financial digitalization
+* Low financial literacy → high demand
 
-## Amenazas
+### **Threats**
 
-* Competidores consolidados
-* Cambios en legislación fiscal
-* Entrada de bancos tradicionales en este mercado
+* Established competitors
+* Changes in tax legislation
+* Entry of traditional banks into this market
