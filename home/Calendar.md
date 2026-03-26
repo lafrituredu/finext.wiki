@@ -1,10 +1,5 @@
 # :date: Sprint 0 Calendar
 
-### Goals:
-
-* Define in detail all aspects of the project, including its functionalities and structure.
-* Define the project in detail by organizing its functionalities and structure into clear sprints.
-
 ### Tasks:
 
 * Product Backlog
@@ -35,13 +30,13 @@
 
 # :date: Sprint 1 Calendar
 
-### Goals:
-
-* \-
-
 ### Tasks:
 
-* \-
+* Develop the public-facing pages of the website.
+* Implement the full authentication flow (login, registration, and logout).
+* Build the initial version of the dashboard.
+* Start implementing the cash flow visualization.
+* Ensure users can register, log in, and access a basic financial overview.
 
 ## **April 2026**
 
@@ -64,22 +59,19 @@
 
 # :date: Sprint 2 Calendar
 
-### Goals:
-
-* \-
-
 ### Tasks:
 
-* \-
+* Update profile functionality.
+* Further develop the dashboard in more depth.
+* Create and track financial goals.
 
-## **- 2026**
+## **April-May 2026**
 
 | **Lu** | **Ma** | **Mie** | **Ju** | **Vi** | **Sa** | **Do** |
 |--------|--------|---------|--------|--------|--------|--------|
-|  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |
+|  |  | :speech_balloon: 22 | :speech_balloon: 23 | :speech_balloon: 24 | :speech_balloon: 25 | :speech_balloon: 26 |
+| :speech_balloon: 27 | :speech_balloon: 28 | :speech_balloon: 29 | :speech_balloon: 30 | :speech_balloon: 1 |  2 | 3 |
+| 4 | 5 | 6 |  |  |  |  |
 
 ### Calendar team:
 
@@ -93,15 +85,15 @@
 
 # :date: Sprint 3 Calendar
 
-### Goals:
-
-* \-
-
 ### Tasks:
 
-* \-
+* Create and develop the manager role
+* Enable users to generate PDF reports of their finances
+* Implement freelancer tax data management
+* Add support for freelancer quarterly tax tracking
+* Implement password recovery functionality
 
-## **- 2026**
+## **2026**
 
 | **Lu** | **Ma** | **Mie** | **Ju** | **Vi** | **Sa** | **Do** |
 |--------|--------|---------|--------|--------|--------|--------|
