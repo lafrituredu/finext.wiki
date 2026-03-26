@@ -23,4 +23,10 @@ title: Wireframes
 
 ---
 
-![DASHBOARD WIREFRAME.png](uploads/9c83d83dcb5ec250fd5c602cd3ef50d8/DASHBOARD_WIREFRAME.png){width=844 height=600}
+![DASHBOARD WIREFRAME.png](uploads/9c83d83dcb5ec250fd5c602cd3ef50d8/DASHBOARD_WIREFRAME.png){width="844" height="600"}
+
+# :bar_chart: Dashboard Forms
+
+---
+
+![DASHBOARD WIREFRAME.png](uploads/e230729f81f316a2d3f30c7ce73815de/DASHBOARD_WIREFRAME.png){width=844 height=600}
