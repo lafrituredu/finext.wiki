@@ -7,7 +7,7 @@
 
 **Performance**
 
-* The system should display financial data and charts quickly.
+* The system should display financial data and charts in less than 2 seconds.
 * PDF report generation should be completed within a few seconds.
 
 **Security**
