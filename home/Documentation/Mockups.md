@@ -55,3 +55,17 @@ _(The blank spaces are content that will be added once the app is developed, the
 :iphone: Tablet Portrait
 
 :iphone: Mobile Phone
+
+# :scales: Legal
+
+---
+
+:desktop: Desktop
+
+:computer: Desktop
+
+:iphone: Tablet Landscape
+
+:iphone: Tablet Portrait
+
+:iphone: Mobile Phone
