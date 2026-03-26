@@ -95,3 +95,13 @@
 
 > **US21**\
 > As a user, I want to grant a manager access to my account so they can manage my finances.
+
+### Extras
+
+> US22
+>
+> As a user, I want to change my profile data so I can update my data. 
+
+> US23
+>
+> As a user, I want to be able to customize my profile so I can organize it.
