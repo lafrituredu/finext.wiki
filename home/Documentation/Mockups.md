@@ -36,6 +36,8 @@ _(The blank spaces are content that will be added once the app is developed, the
 
 :computer: Desktop
 
+![Desktop - Mockup-1.png](uploads/d0feaa6e9e621b3b20a22dba84a6e340/Desktop_-_Mockup-1.png){width=800 height=600}
+
 :iphone: Tablet Landscape
 
 :iphone: Tablet Portrait
