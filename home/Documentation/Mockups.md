@@ -74,13 +74,15 @@ _(The blank spaces are content that will be added once the app is developed, the
 
 :iphone: Mobile Phone
 
-![Móvil - Mockup.png](uploads/65e64fc4ff7881fcecfa43e8a8dba8ff/M%C3%B3vil_-_Mockup.png){width=226 height=600}
+![Móvil - Mockup.png](uploads/65e64fc4ff7881fcecfa43e8a8dba8ff/M%C3%B3vil_-_Mockup.png){width="226" height="600"}
 
 # :scales: Legal
 
 ---
 
 :desktop: Desktop
+
+![Politicas de privacidad- Desktop.png](uploads/4d1ce5e68a69a5273bf559f779f4ecca/Politicas_de_privacidad-_Desktop.png){width=900 height=507}
 
 :computer: Desktop
 
