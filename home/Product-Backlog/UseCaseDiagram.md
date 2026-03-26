@@ -1,1 +1,1 @@
-![Use_cases_diagram.png](uploads/947c6a80449fe143f191d8bdb98a3f62/Use_cases_diagram.png){width=786 height=1114}
+![Use case diagram.png](uploads/d86e05bf83637dfb953fabf5bd0d14b9/Use_case_diagram.png){width=762 height=1083}
