@@ -50,7 +50,7 @@ _(The blank spaces are content that will be added once the app is developed, the
 
 :iphone: Mobile Phone
 
-![Móvil - Mockup-1.png](uploads/c4e9b1c5f8fbc13ba166b38e72c1b8f5/M%C3%B3vil_-_Mockup-1.png){width=248 height=600}
+![Móvil - Mockup-1.png](uploads/c4e9b1c5f8fbc13ba166b38e72c1b8f5/M%C3%B3vil_-_Mockup-1.png){width="248" height="600"}
 
 # :bust_in_silhouette: Register
 
@@ -58,9 +58,11 @@ _(The blank spaces are content that will be added once the app is developed, the
 
 :desktop: Desktop
 
-![Register - Desktop.png](uploads/aa64b5a3f2d75347db438c71424ce33f/Register_-_Desktop.png){width=900 height=507}
+![Register - Desktop.png](uploads/aa64b5a3f2d75347db438c71424ce33f/Register_-_Desktop.png){width="900" height="507"}
 
 :computer: Desktop
+
+![Desktop - Mockup.png](uploads/4f943c5c1236524479d3c1fb1dea4879/Desktop_-_Mockup.png){width=800 height=600}
 
 :iphone: Tablet Landscape
 
