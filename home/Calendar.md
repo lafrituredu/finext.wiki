@@ -1,9 +1,31 @@
-# **March 2026**
+# Sprint 0 Calendar
+
+### Goals:
+
+* Definir detalladamente todos los puntos del proyecto, sus funcionalidades y estructura
+
+### Tasks:
+
+* Product Backlog
+* Wireframe/Mockups
+* Project Documentation
+* Database Design: ER model & Relational model
+* Daily meetings
+* Calendar organization
+
+## **March 2026**
 
 | **Lu** | **Ma** | **Mie** | **Ju** | **Vi** | **Sa** | **Do** |
 |--------|--------|---------|--------|--------|--------|--------|
-| :speech_balloon:_9_ | :speech_balloon:_10_ | :speech_balloon:_11_ | :speech_balloon:_12_ | :speech_balloon:_13_ | _14_ | _15_ |
-| :speech_balloon:_16_ | :speech_balloon:_17_ | :speech_balloon:_18_ | :speech_balloon:_19_ | _20_ | _21_ | _22_ |
-| _23_ | _24_ | _25_ | _26_ | _27_ | _28_ | _29_ |
+| :speech_balloon:🏃_9_ | :speech_balloon:_10_ | :speech_balloon:_11_ | :speech_balloon:_12_ | :speech_balloon:_13_ | :crescent_moon:_14_ | :crescent_moon:_15_ |
+| :speech_balloon:_16_ | :speech_balloon:_17_ | :speech_balloon:_18_ | :speech_balloon:_19_ | :speech_balloon:_20_ | :crescent_moon:_21_ | :crescent_moon:_22_ |
+| :speech_balloon:_23_ | :speech_balloon:_24_ | :speech_balloon:_25_ | :speech_balloon::package:_26_ | _↩️27_ | :crescent_moon:_28_ | :crescent_moon:_29_ |
 | _30_ | _31_ |  |  |  |  |  |
 
+### Calendar team:
+
+* 🏃 Start sprint
+* :speech_balloon: Daily meeting
+* :package: Submit Pt0
+* :crescent_moon: Weekend
+* ↩️ Sprint retrospective
