@@ -27,3 +27,31 @@ _(The blank spaces are content that will be added once the app is developed, the
 :iphone: Mobile Phone
 
 ![Móvil - FiNextDashboard.png](uploads/94314ed4a23cfccf7ec454db4fb1d519/M%C3%B3vil_-_FiNextDashboard.png){width="169" height="600"}
+
+# :bust_in_silhouette: Login
+
+---
+
+:desktop: Desktop
+
+:computer: Desktop
+
+:iphone: Tablet Landscape
+
+:iphone: Tablet Portrait
+
+:iphone: Mobile Phone
+
+# :bust_in_silhouette: Register
+
+---
+
+:desktop: Desktop
+
+:computer: Desktop
+
+:iphone: Tablet Landscape
+
+:iphone: Tablet Portrait
+
+:iphone: Mobile Phone
