@@ -34,7 +34,7 @@ _(The blank spaces are content that will be added once the app is developed, the
 
 :desktop: Desktop
 
-![Login - Desktop.png](uploads/237349d16dbc48aaf56464c1b769106d/Login_-_Desktop.png){width=900 height=507}
+![Login - Desktop.png](uploads/237349d16dbc48aaf56464c1b769106d/Login_-_Desktop.png){width="900" height="507"}
 
 :computer: Desktop
 
@@ -42,19 +42,23 @@ _(The blank spaces are content that will be added once the app is developed, the
 
 :iphone: Tablet Landscape
 
-![Tablet_Landscape - Mockup-1.png](uploads/1f030e085015b2554f6e27c2fd2e6750/Tablet_Landscape_-_Mockup-1.png){width=668 height=600}
+![Tablet_Landscape - Mockup-1.png](uploads/1f030e085015b2554f6e27c2fd2e6750/Tablet_Landscape_-_Mockup-1.png){width="668" height="600"}
 
 :iphone: Tablet Portrait
 
-![Tablet_Portrait - Mockup-1.png](uploads/7e930730e585eaa51870a1026fd8e312/Tablet_Portrait_-_Mockup-1.png){width=501 height=600}
+![Tablet_Portrait - Mockup-1.png](uploads/7e930730e585eaa51870a1026fd8e312/Tablet_Portrait_-_Mockup-1.png){width="501" height="600"}
 
 :iphone: Mobile Phone
+
+![Móvil - Mockup-1.png](uploads/c4e9b1c5f8fbc13ba166b38e72c1b8f5/M%C3%B3vil_-_Mockup-1.png){width=248 height=600}
 
 # :bust_in_silhouette: Register
 
 ---
 
 :desktop: Desktop
+
+![Register - Desktop.png](uploads/aa64b5a3f2d75347db438c71424ce33f/Register_-_Desktop.png){width=900 height=507}
 
 :computer: Desktop
 
