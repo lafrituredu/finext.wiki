@@ -26,6 +26,10 @@ The platform also supports basic tax estimation and financial organization, maki
 Currently, many individuals, freelancers, and small professionals struggle to manage their personal and business finances effectively. Existing tools are often complex and usually geared toward large companies.\
 The main issue is the lack of a simple tool that clearly shows personal cash flow while also helping to account for tax-related aspects such as VAT, income tax, or self-employment contributions.
 
+**Competence:**
+
+Holded, Geyce, and Firefly III offer financial management and accounting functionalities, but they tend to be too complex, business-oriented, or lacking in user-friendly design for individuals and freelancers. While these platforms provide powerful tools, they often require accounting knowledge or are not focused on simplicity and clear cash flow visualization.
+
 ## **2. Project description and motivation**
 
 We aim to create a simple, clear, and powerful financial management platform that empowers people to understand and improve their financial lives.
