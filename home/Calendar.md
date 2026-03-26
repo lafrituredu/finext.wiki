@@ -49,7 +49,7 @@
 |--------|--------|---------|--------|--------|--------|--------|
 |  |  | :beach:_1_ | :beach:_2_ | :beach:_3_ | :crescent_moon:_4_ | :crescent_moon:_5_ |
 | :beach:_6_ | :speech_balloon:_7_:runner: | :speech_balloon:_8_ | :speech_balloon:_9_ | :speech_balloon:_10_ | :crescent_moon:_11_ | :crescent_moon:_12_ |
-| :speech_balloon:_13_ | :speech_balloon:14 | :speech_balloon:_15_ | :speech_balloon:16 | :speech_balloon:_17_ | :crescent_moon:_18_ | :crescent_moon:_19_ |
+| :speech_balloon:_13_ | :speech_balloon:_14_ | :speech_balloon:_15_ | :speech_balloon:_16_ | :speech_balloon:_17_ | :crescent_moon:_18_ | :crescent_moon:_19_ |
 | :speech_balloon:_20_ | :speech_balloon:_21_:package: | :leftwards_arrow_with_hook:_22_ | 23 | 24 | :crescent_moon:_25_ | :crescent_moon:_26_ |
 | 27 | 28 | 29 | 30 |  |  |  |
 
