@@ -47,10 +47,10 @@
 
 | **Lu** | **Ma** | **Mie** | **Ju** | **Vi** | **Sa** | **Do** |
 |--------|--------|---------|--------|--------|--------|--------|
-|  |  | :beach:1 | :beach:2 | :beach:3 | :crescent_moon:4 | :crescent_moon:5 |
-| :beach:6 | :speech_balloon:7 | :speech_balloon:8 | :speech_balloon:9 | :speech_balloon:10 | :crescent_moon:11 | :crescent_moon:12 |
-| 13 | 14 | 15 | 16 | 17 | :crescent_moon:18 | :crescent_moon:19 |
-| 20 | 21 | 22 | 23 | 24 | :crescent_moon:25 | :crescent_moon:26 |
+|  |  | :beach:_1_ | :beach:_2_ | :beach:_3_ | :crescent_moon:_4_ | :crescent_moon:_5_ |
+| :beach:_6_ | :speech_balloon:_7_ | :speech_balloon:_8_ | :speech_balloon:_9_ | :speech_balloon:_10_ | :crescent_moon:_11_ | :crescent_moon:_12_ |
+| 13 | 14 | 15 | 16 | 17 | :crescent_moon:_18_ | :crescent_moon:_19_ |
+| 20 | 21 | 22 | 23 | 24 | :crescent_moon:_25_ | :crescent_moon:_26_ |
 | 27 | 28 | 29 | 30 |  |  |  |
 
 ### Calendar team:
