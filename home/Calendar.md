@@ -97,14 +97,14 @@
 |--------|--------|---------|--------|--------|--------|--------|
 |  |  |  | :runner: 7 | :speech_balloon: 8 | 9 | 10 |
 | :speech_balloon: 11 | :speech_balloon: 12 | :speech_balloon: 13 | :speech_balloon: 14 | :speech_balloon: 15 | 16 | 17 |
-| :speech_balloon: 18 | :speech_balloon: 19 | :speech_balloon: 20 |  21 |  22 | 23 | 24 |
-| 25 | 26 | 27 | 28 | 29 |  |  |
+| :speech_balloon: 18 | :speech_balloon: 19 | :speech_balloon: 20 | :speech_balloon: 21 | :speech_balloon: 22 |  23 | 24 |
+| :speech_balloon: 25 | :package: 26 |  27 | :microphone: 28 | :microphone: 29 |  |  |
 
 ### Calendar team:
 
 * :runner: Start sprint
 * :speech_balloon: Daily meeting
-* :package: Submit Pt0
+* :package: Submit Pt3
 * :crescent_moon: Weekend
 * :leftwards_arrow_with_hook: Sprint retrospective
 * :microphone: Presentation
