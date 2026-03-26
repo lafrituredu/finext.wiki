@@ -34,13 +34,19 @@ _(The blank spaces are content that will be added once the app is developed, the
 
 :desktop: Desktop
 
+![Login - Desktop.png](uploads/237349d16dbc48aaf56464c1b769106d/Login_-_Desktop.png){width=900 height=507}
+
 :computer: Desktop
 
-![Desktop - Mockup-1.png](uploads/d0feaa6e9e621b3b20a22dba84a6e340/Desktop_-_Mockup-1.png){width=800 height=600}
+![Desktop - Mockup-1.png](uploads/d0feaa6e9e621b3b20a22dba84a6e340/Desktop_-_Mockup-1.png){width="800" height="600"}
 
 :iphone: Tablet Landscape
 
+![Tablet_Landscape - Mockup-1.png](uploads/1f030e085015b2554f6e27c2fd2e6750/Tablet_Landscape_-_Mockup-1.png){width=668 height=600}
+
 :iphone: Tablet Portrait
+
+![Tablet_Portrait - Mockup-1.png](uploads/7e930730e585eaa51870a1026fd8e312/Tablet_Portrait_-_Mockup-1.png){width=501 height=600}
 
 :iphone: Mobile Phone
 
