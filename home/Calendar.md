@@ -2,7 +2,8 @@
 
 ### Goals:
 
-* Definir detalladamente todos los puntos del proyecto, sus funcionalidades y estructura
+* Define in detail all aspects of the project, including its functionalities and structure.
+* Define the project in detail by organizing its functionalities and structure into clear sprints.
 
 ### Tasks:
 
