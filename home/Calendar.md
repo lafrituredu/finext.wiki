@@ -95,10 +95,10 @@
 
 | **Lu** | **Ma** | **Mie** | **Ju** | **Vi** | **Sa** | **Do** |
 |--------|--------|---------|--------|--------|--------|--------|
-|  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |
+|  |  |  | :runner: 7 | :speech_balloon: 8 | 9 | 10 |
+| :speech_balloon: 11 | :speech_balloon: 12 | :speech_balloon: 13 | :speech_balloon: 14 | :speech_balloon: 15 | 16 | 17 |
+| :speech_balloon: 18 | :speech_balloon: 19 | :speech_balloon: 20 |  21 |  22 | 23 | 24 |
+| 25 | 26 | 27 | 28 | 29 |  |  |
 
 ### Calendar team:
 
