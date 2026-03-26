@@ -31,4 +31,4 @@
 * :crescent_moon: Weekend
 * :leftwards_arrow_with_hook: Sprint retrospective
 * :microphone: Presentation
-* :beach:Holidays
+* :beach: Holidays
