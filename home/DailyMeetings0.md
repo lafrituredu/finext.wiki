@@ -1,6 +1,14 @@
 ---
 title: "\U0001F4C5 Daily Meetings [Sprint 0]"
 ---
+## 26/03/2026
+
+| Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
+|--------|----------------------------------------|-----------------------------|-----------------------------------------|
+| Eduardo Rubio | Acabar las user stories, y cerrar la db, acabar el diagrama de casos de uso | Hacer el calendario, y revisar los non functional requirements | No |
+| Jeremy Intriago | Acabar las user stories, y cerrar la db | Crear las tasks y poner los tiempos/estimaciones | No |
+| Marc Gilvert | Rehacer el modelo relacional y continuar con los wireframes | El wireframe y mockup del seo | No |
+
 ## 25/03/2026
 
 | Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
