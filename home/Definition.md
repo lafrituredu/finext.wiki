@@ -35,3 +35,27 @@ Holded, Geyce, and Firefly III offer financial management and accounting functio
 We aim to create a simple, clear, and powerful financial management platform that empowers people to understand and improve their financial lives.
 
 FiNext is built to remove complexity from personal finance, helping users make smarter decisions, stay organized, and confidently plan their future—whether they are individuals managing daily expenses or freelancers handling more complex financial responsibilities.
+
+# DAFO (Análisis estratégico)
+
+## Fortalezas
+
+* Enfoque claro en **simplicidad**
+* Integración de **finanzas + fiscalidad**
+
+## Debilidades
+
+* Necesidad de datos fiables para cálculos fiscales
+* Competencia ya posicionada
+
+## Oportunidades
+
+* Crecimiento de autónomos
+* Digitalización financiera
+* Baja educación financiera → alta demanda
+
+## Amenazas
+
+* Competidores consolidados
+* Cambios en legislación fiscal
+* Entrada de bancos tradicionales en este mercado
