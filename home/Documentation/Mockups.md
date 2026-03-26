@@ -66,13 +66,15 @@ _(The blank spaces are content that will be added once the app is developed, the
 
 :iphone: Tablet Landscape
 
-![Tablet_Landscape - Mockup.png](uploads/0591366d93e5323fb02e27700b9a26ae/Tablet_Landscape_-_Mockup.png){width=668 height=600}
+![Tablet_Landscape - Mockup.png](uploads/0591366d93e5323fb02e27700b9a26ae/Tablet_Landscape_-_Mockup.png){width="668" height="600"}
 
 :iphone: Tablet Portrait
 
-![Tablet_Portrait - Mockup.png](uploads/75ffe00ca0920be9c8171072c87a7aea/Tablet_Portrait_-_Mockup.png){width=450 height=600}
+![Tablet_Portrait - Mockup.png](uploads/75ffe00ca0920be9c8171072c87a7aea/Tablet_Portrait_-_Mockup.png){width="450" height="600"}
 
 :iphone: Mobile Phone
+
+![Móvil - Mockup.png](uploads/65e64fc4ff7881fcecfa43e8a8dba8ff/M%C3%B3vil_-_Mockup.png){width=226 height=600}
 
 # :scales: Legal
 
