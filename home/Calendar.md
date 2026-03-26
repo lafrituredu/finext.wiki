@@ -1,4 +1,4 @@
-# :date:Sprint 0 Calendar
+# :date: Sprint 0 Calendar
 
 ### Goals:
 
@@ -33,7 +33,7 @@
 * :microphone: Presentation
 * :beach: Holidays
 
-# :date:Sprint 1 Calendar
+# :date: Sprint 1 Calendar
 
 ### Goals:
 
@@ -62,7 +62,7 @@
 * :leftwards_arrow_with_hook: Sprint retrospective
 * :beach: Holidays
 
-# :date:Sprint 2 Calendar
+# :date: Sprint 2 Calendar
 
 ### Goals:
 
@@ -91,7 +91,7 @@
 * :microphone: Presentation
 * :beach: Holidays
 
-# :date:Sprint 3 Calendar
+# :date: Sprint 3 Calendar
 
 ### Goals:
 
