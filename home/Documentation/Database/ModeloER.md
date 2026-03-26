@@ -1,1 +1,1 @@
-# Diagrama Modelo ER![image.png](uploads/419e8b988f2537a7f04e3c67a6643975/image.png){width="900" height="537"}
+# ![image.png](uploads/419e8b988f2537a7f04e3c67a6643975/image.png){width="900" height="537"}
