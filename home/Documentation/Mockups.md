@@ -86,12 +86,16 @@ _(The blank spaces are content that will be added once the app is developed, the
 
 :computer: Desktop
 
-![Politicas de privacidad- Desktop-1.png](uploads/9438d55b1051c6c4d2f0a784e94c4b95/Politicas_de_privacidad-_Desktop-1.png){width=800 height=600}
+![Politicas de privacidad- Desktop-1.png](uploads/9438d55b1051c6c4d2f0a784e94c4b95/Politicas_de_privacidad-_Desktop-1.png){width="800" height="600"}
 
 :iphone: Tablet Landscape
 
-![Tablet_Landscape - Mockup.png](uploads/bc301149aa0875416b72994657ec62d9/Tablet_Landscape_-_Mockup.png){width=668 height=600}
+![Tablet_Landscape - Mockup.png](uploads/bc301149aa0875416b72994657ec62d9/Tablet_Landscape_-_Mockup.png){width="668" height="600"}
 
 :iphone: Tablet Portrait
 
+![Tablet_Portrait - Mockup.png](uploads/5675a0eb8179bbab8d0dc28a61c76876/Tablet_Portrait_-_Mockup.png){width=516 height=600}
+
 :iphone: Mobile Phone
+
+![Móvil - Mockup.png](uploads/06fad2e0f1a630e9b1ed70d0f81f389f/M%C3%B3vil_-_Mockup.png){width=264 height=600}
