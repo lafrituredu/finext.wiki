@@ -98,10 +98,10 @@
 
 ### Extras
 
-> US22
+> **US22**
 >
-> As a user, I want to change my profile data so I can update my data. 
+> As a user, I want to change my profile data so I can update my data.
 
-> US23
+> **US23**
 >
 > As a user, I want to be able to customize my profile so I can organize it.
