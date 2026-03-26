@@ -69,15 +69,15 @@
 
 | **Lu** | **Ma** | **Mie** | **Ju** | **Vi** | **Sa** | **Do** |
 |--------|--------|---------|--------|--------|--------|--------|
-|  |  | :speech_balloon: 22 | :speech_balloon: 23 | :speech_balloon: 24 | :speech_balloon: 25 | :speech_balloon: 26 |
-| :speech_balloon: 27 | :speech_balloon: 28 | :speech_balloon: 29 | :speech_balloon: 30 | :speech_balloon: 1 |  2 | 3 |
-| 4 | 5 | 6 |  |  |  |  |
+|  |  | :speech_balloon: 22 :runner: | :speech_balloon: 23 | :speech_balloon: 24 | :crescent_moon: 25 | :crescent_moon: 26 |
+| :speech_balloon: 27 | :speech_balloon: 28 | :speech_balloon: 29 | :speech_balloon: 30 | :speech_balloon: 1 |  2 | :crescent_moon: 3 |
+| :speech_balloon: 4 | :speech_balloon: 5 | :speech_balloon: 6 :package: |  |  |  |  |
 
 ### Calendar team:
 
 * :runner: Start sprint
 * :speech_balloon: Daily meeting
-* :package: Submit Pt0
+* :package: Submit Pt2
 * :crescent_moon: Weekend
 * :leftwards_arrow_with_hook: Sprint retrospective
 * :microphone: Presentation
