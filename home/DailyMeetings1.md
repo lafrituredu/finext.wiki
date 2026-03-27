@@ -1,3 +1,56 @@
 ---
 title: "\U0001F4C5 Daily Meetings [Sprint 1]"
 ---
+## 27/03/2026
+
+<table>
+<tr>
+<th>Member</th>
+<th>
+
+**What did you accomplish yesterday?**
+</th>
+<th>
+
+**What will you do today?**
+</th>
+<th>
+
+**Are there any blockers in your way?**
+</th>
+</tr>
+<tr>
+<td>Eduardo Rubio</td>
+<td>Revisamos todo el sprint0 para entregar y cree el proyecto React para comenzar a trabajar en la organizacion del proyecto.</td>
+<td>
+
+Continuar con el proyecto de react y hacer los mockups responsive de la vista home.
+
+Sprint review con Isabel
+</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Jeremy Intriago</td>
+<td>Empezo los diseños del formulario de "Transacciones" y revisar y entregar el sprint0</td>
+<td>
+
+Continuar con los mockups.
+
+Sprint review con Isabel
+</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Marc Gilvert</td>
+<td>Wireframe y mockup del seo, y revisar sprint0</td>
+<td>
+
+Wireframe y mockup vista about us.
+
+Sprint review con Isabel
+</td>
+<td>No</td>
+</tr>
+</table>
+
