@@ -1,6 +1,14 @@
 ---
 title: "\U0001F4C5 Daily Meetings [Sprint 1]"
 ---
+## 07/04/2026
+
+| Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
+|--------|----------------------------------------|-----------------------------|-----------------------------------------|
+| Eduardo Rubio | Trabajar en la vista home y diferentes pages de la web. | Seguir con la vista home y hacer el sprint retrospective. | No |
+| Jeremy Intriago | \- | \- | No |
+| Marc Gilvert | Trabajar en la vista del login. | Trabajar y configurar en el backend de la web. | No |
+
 ## 27/03/2026
 
 <table>
