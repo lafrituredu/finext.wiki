@@ -1,6 +1,14 @@
 ---
 title: "\U0001F4C5 Daily Meetings [Sprint 1]"
 ---
+## 08/04/2026
+
+| Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
+|--------|----------------------------------------|-----------------------------|-----------------------------------------|
+| Eduardo Rubio | Trabajar en el home (responsive) | Intentar acabar la estructura principal del home | El archivo tailwind.config.js no funciona correctamente y no encuentro solucion |
+| Jeremy Intriago | Trabajar en el dashboard y las cards principales del flujo de caja | Continuar con el dashboard y sus funcionalidades | Reunión con la tutora |
+| Marc Gilvert | Implementar el laravel en el proyecto | Empezar con la db | No |
+
 ## 07/04/2026
 
 | Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
