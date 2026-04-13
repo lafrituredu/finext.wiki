@@ -1,11 +1,27 @@
 ---
 title: "\U0001F4C5 Daily Meetings [Sprint 1]"
 ---
+## 13/04/2026
+
+| Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
+|--------|----------------------------------------|-----------------------------|-----------------------------------------|
+| Eduardo Rubio | Empezar y acabar con el frontend/backend transacciones | Comentar apartados del codigo y mejorar partes del codigo en general. | No |
+| Jeremy Intriago | Acabar el overview y acabar el diseño en figma de transactions | Comenzar con el apartados de "categories". | No |
+| Marc Gilvert | Seguir con la funcionalidad del login / tokens | Corregir apartado de tokens. | No |
+
+## 10/04/2026
+
+| Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
+|--------|----------------------------------------|-----------------------------|-----------------------------------------|
+| Eduardo Rubio |  |  | No |
+| Jeremy Intriago |  |  | No |
+| Marc Gilvert |  |  | No |
+
 ## 09/04/2026
 
 | Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
 |--------|----------------------------------------|-----------------------------|-----------------------------------------|
-| Eduardo Rubio | Acabe la estructura de la vista home(responsive) y  estube mirando como funcionaba axios en react | Trabajar en el sidebar del menu home | No |
+| Eduardo Rubio | Acabe la estructura de la vista home(responsive) y estube mirando como funcionaba axios en react | Trabajar en el sidebar del menu home | No |
 | Jeremy Intriago | Acabo el sidebar del dashboard | Intentar acabar el frontend del overview | No |
 | Marc Gilvert | Conectar con la bd y empezar a crear la api del login | Terminar la api del login/register y que quede funcional | No |
 
