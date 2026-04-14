@@ -5,7 +5,7 @@ title: "\U0001F4C5 Daily Meetings [Sprint 1]"
 
 | Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
 |--------|----------------------------------------|-----------------------------|-----------------------------------------|
-| Eduardo Rubio | Corregí y mejore apartados del código como el side/navbar. Añadí el menú móvil para las vistas reducidas | Hacer un formulario de categorías funcional. | No |
+| Eduardo Rubio | Corregí y mejore apartados del código como el side/navbar. Añadí el menú móvil para las vistas reducidas | Hacer un formulario de categorías funcional y funcionalidad borrar transaccion. | No |
 | Jeremy Intriago | Configurar el servicio de categorías (en proceso). | Hacer un diseño de la vista de categorías e implementarlo | Menos horas de trabajo por motivos personales hoy -1h. |
 | Marc Gilvert | Corregir el apartado de los tokens y modificar el login para el axios. | Dejar el login listo. | No |
 
