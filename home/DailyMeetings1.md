@@ -5,8 +5,8 @@ title: "\U0001F4C5 Daily Meetings [Sprint 1]"
 
 | Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
 |--------|----------------------------------------|-----------------------------|-----------------------------------------|
-| Eduardo Rubio | Trabaje en el formulario de transacciones y añadi la funcionalidad delete transaction. | Detailed user cases. | No |
-| Jeremy Intriago | Trabajo en la api de las categorias y un diseño de la vista categorias. | Detailed user cases. | No |
+| Eduardo Rubio | Trabaje en el formulario de transacciones y añadi la funcionalidad delete transaction. | Detailed use cases. | No |
+| Jeremy Intriago | Trabajo en la api de las categorias y un diseño de la vista categorias. | Detailed use cases. | No |
 | Marc Gilvert | Trabajar en la vista del login y register y correccion de errores de la funcionalidad | Validar el token en el backend y detailed user cases. | No |
 
 ## 14/04/2026
