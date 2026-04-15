@@ -136,3 +136,74 @@ title: DetailedUseCases
 </tr>
 </table>
 
+<table>
+<tr>
+<th>User Case</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>Update Transaction</td>
+</tr>
+<tr>
+<td>ID</td>
+<td>UC06</td>
+</tr>
+<tr>
+<td>Author</td>
+<td>Eduardo</td>
+</tr>
+<tr>
+<td>Date</td>
+<td>15/04/2026</td>
+</tr>
+<tr>
+<td>Description</td>
+<td>As a user, I want to update transactions so I can keep track of my finances.</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>User</td>
+</tr>
+<tr>
+<td>Preconditions</td>
+<td>User has an active account and can access to the dashboard</td>
+</tr>
+<tr>
+<td>Normal flux:</td>
+<td>
+
+1. The user navigates to the transactions section.
+2. The user clicks the "Edit Transaction" icon.
+3. The system displays a transaction form with the current transaction data.
+4. The user edit the transaction details.
+5. The user submits the form with the new data.
+6. The system validates the input data.
+7. The system saves the transaction at the database.
+8. The system confirms that the transaction has been successfully updated.
+9. The user can view the updated transaction in the transactions list.
+</td>
+</tr>
+<tr>
+<td>Alternative flux</td>
+<td>
+
+**A1. Invalid Input Data**
+
+1. In step 6, the system detects invalid or missing data.
+2. The system displays error messages indicating the issues.
+3. The user corrects the data.
+
+**A2. User Cancels Transaction Update**
+
+1. Before submitting the form, the user clicks the "Cancel" button.
+2. The system discards the entered data.
+3. The transaction data selected is back to the original state.
+</td>
+</tr>
+<tr>
+<td>PostConditios</td>
+<td>The user can now view both updated and previously created transactions.</td>
+</tr>
+</table>
+
