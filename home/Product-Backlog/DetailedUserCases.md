@@ -347,3 +347,73 @@ A2 – Server error
 </tr>
 </table>
 
+<table>
+<tr>
+<th>User Case</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>Create New Goal</td>
+</tr>
+<tr>
+<td>ID</td>
+<td>UC13</td>
+</tr>
+<tr>
+<td>Author</td>
+<td>Eduardo</td>
+</tr>
+<tr>
+<td>Date</td>
+<td>15/04/2026</td>
+</tr>
+<tr>
+<td>Description</td>
+<td>As a user, I want to create financial goals by defining an amount and a deadline so I can plan my savings.</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>User</td>
+</tr>
+<tr>
+<td>Preconditions</td>
+<td>User has an active account and can access to the dashboard</td>
+</tr>
+<tr>
+<td>Normal flux:</td>
+<td>
+
+1. The user navigates to the financial goals section.
+2. The user clicks the "Create Goal" button.
+3. The system displays a goal creation form.
+4. The user enters the goal details.
+5. The user submits the form.
+6. The system validates the input data.
+7. The system saves the financial goal.
+8. The system confirms that the goal has been successfully created.
+9. The user can view the newly created goal in the goals view or the overview view.
+</td>
+</tr>
+<tr>
+<td>Alternative flux</td>
+<td>
+
+**A1. Invalid Input Data**
+
+1. In step 6, the system detects invalid or missing data.
+2. The system displays error messages indicating the issues.
+3. The user corrects the data.
+
+**A2. User Cancels Goal Creation**
+
+1. Before submitting the form, the user clicks the "Cancel" button.
+2. The system discards the entered data.
+</td>
+</tr>
+<tr>
+<td>PostConditios</td>
+<td>The user can now view both newly and previously created goals.</td>
+</tr>
+</table>
+
