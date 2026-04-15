@@ -1,9 +1,7 @@
 ---
 title: DetailedUseCases
 ---
-# The Details of each UserCase
-
-# 
+# The Details of each UseCase
 
 <table>
 <tr>
