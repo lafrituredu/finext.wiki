@@ -2,3 +2,137 @@
 title: DetailedUseCases
 ---
 # The Details of each UserCase
+
+# 
+
+<table>
+<tr>
+<th>User Case</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>Register</td>
+</tr>
+<tr>
+<td>ID</td>
+<td>UC03</td>
+</tr>
+<tr>
+<td>Author</td>
+<td>Eduardo</td>
+</tr>
+<tr>
+<td>Date</td>
+<td>15/04/2026</td>
+</tr>
+<tr>
+<td>Description</td>
+<td>As a visitor, I want to create an account so I can log in and use the web dashboard’s functionalities.</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>Visitor</td>
+</tr>
+<tr>
+<td>Preconditions</td>
+<td>Visitor visit the front page.</td>
+</tr>
+<tr>
+<td>Normal flux:</td>
+<td>
+
+1. The visitor clicks the sign-in button.
+2. The visitor clicks the register button inside the sign-in view.
+3. The visitor enters their credentials and clicks register.
+4. The system validates the email and password format and prompts for validation.
+5. The account is successfully created.
+</td>
+</tr>
+<tr>
+<td>Alternative flux</td>
+<td>
+
+**A1. Invalid credentials.**
+
+1. The email is already taken, an error is displayed.
+2. The password does not follow the validation rules, button is disabled.
+</td>
+</tr>
+<tr>
+<td>PostConditios</td>
+<td>The user has a verified account and can log in.</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<th>User Case</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>New Transaction</td>
+</tr>
+<tr>
+<td>ID</td>
+<td>UC05</td>
+</tr>
+<tr>
+<td>Author</td>
+<td>Eduardo</td>
+</tr>
+<tr>
+<td>Date</td>
+<td>15/04/2026</td>
+</tr>
+<tr>
+<td>Description</td>
+<td>As a user, I want to create transactions so I can keep track of my finances.</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>User</td>
+</tr>
+<tr>
+<td>Preconditions</td>
+<td>User is loged in and at the transactions view</td>
+</tr>
+<tr>
+<td>Normal flux:</td>
+<td>
+
+1. The user navigates to the transactions section.
+2. The user clicks the "New Transaction" button.
+3. The system displays a transaction form.
+4. The user enters the transaction details.
+5. The user submits the form.
+6. The system validates the input data.
+7. The system saves the transaction at the database.
+8. The system confirms that the transaction has been successfully created.
+9. The user can view the newly created transaction in the transactions list.
+</td>
+</tr>
+<tr>
+<td>Alternative flux</td>
+<td>
+
+**A1. Invalid Input Data**
+
+1. In step 6, the system detects invalid or missing data.
+2. The system displays error messages indicating the issues.
+3. The user corrects the data.
+
+**A2. User Cancels Transaction Creation**
+
+1. Before submitting the form, the user clicks the "Cancel" button.
+2. The system discards the entered data.
+3. The form is closed and the user is back to the transactions list.
+</td>
+</tr>
+<tr>
+<td>PostConditios</td>
+<td>The user can now view both new and previously created transactions.</td>
+</tr>
+</table>
+
