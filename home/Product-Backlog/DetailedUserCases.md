@@ -1,3 +1,6 @@
+---
+title: DetailedUseCases
+---
 # The Details of each UserCase
 
 | User Case | Description |
