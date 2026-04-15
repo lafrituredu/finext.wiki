@@ -1,6 +1,14 @@
 ---
 title: "\U0001F4C5 Daily Meetings [Sprint 1]"
 ---
+## 15/04/2026
+
+| Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
+|--------|----------------------------------------|-----------------------------|-----------------------------------------|
+| Eduardo Rubio | Trabaje en el formulario de transacciones y añadi la funcionalidad delete transaction. | Detailed user cases. | No |
+| Jeremy Intriago | Trabajo en la api de las categorias y un diseño de la vista categorias. | Detailed user cases. | No |
+| Marc Gilvert | Trabajar en la vista del login y register y correccion de errores de la funcionalidad | Validar el token en el backend y detailed user cases. | No |
+
 ## 14/04/2026
 
 | Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
@@ -21,9 +29,9 @@ title: "\U0001F4C5 Daily Meetings [Sprint 1]"
 
 | Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
 |--------|----------------------------------------|-----------------------------|-----------------------------------------|
-| Eduardo Rubio |  |  | No |
-| Jeremy Intriago |  |  | No |
-| Marc Gilvert |  |  | No |
+| Eduardo Rubio | Acabar el menú movil del sidebar y el home. | Empezar el apartado de transacciones frontend/backend. | No |
+| Jeremy Intriago | Continuar con la vista overview | Acabar el frontend del overview y aprovecho para hacer el diseño de transactions en figma | No |
+| Marc Gilvert | Continuar con la api de login/register | Seguir trabajando en la api. | No |
 
 ## 09/04/2026
 
