@@ -207,3 +207,64 @@ title: DetailedUseCases
 </tr>
 </table>
 
+<table>
+<tr>
+<th>User Case</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>Delete Transaction</td>
+</tr>
+<tr>
+<td>ID</td>
+<td>UC07</td>
+</tr>
+<tr>
+<td>Author</td>
+<td>Eduardo</td>
+</tr>
+<tr>
+<td>Date</td>
+<td>15/04/2026</td>
+</tr>
+<tr>
+<td>Description</td>
+<td>As a user, I want to delete transactions so I can keep track of my finances.</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>User</td>
+</tr>
+<tr>
+<td>Preconditions</td>
+<td>User has an active account and can access to the dashboard</td>
+</tr>
+<tr>
+<td>Normal flux:</td>
+<td>
+
+1. The user navigates to the transactions section.
+2. The user clicks the "Delete Transaction" icon.
+3. The system displays a pop up asking if you are sure.
+4. The user agrees to delete it.
+5. The system delete the transaction at the database.
+6. The system confirms that the transaction has been successfully deleted.
+</td>
+</tr>
+<tr>
+<td>Alternative flux</td>
+<td>
+
+**A1. User Cancels Transaction Delete**
+
+1. Before submitting the form, the user clicks the "Cancel" button.
+2. The system does not delete the transaction.
+</td>
+</tr>
+<tr>
+<td>PostConditios</td>
+<td>The user can now view both updated and previously created transactions.</td>
+</tr>
+</table>
+
