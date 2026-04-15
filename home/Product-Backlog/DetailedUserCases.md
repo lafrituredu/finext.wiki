@@ -3,6 +3,8 @@ title: DetailedUseCases
 ---
 # The Details of each UseCase
 
+# **UC01**
+
 <table>
 <tr>
 <th>User Case</th>
@@ -84,6 +86,8 @@ A2 – Server error
 </tr>
 </table>
 
+# **UC02**
+
 <table>
 <tr>
 <th>User Case</th>
@@ -143,6 +147,12 @@ A2 – Server error
 <td>The user has a verified account and can log in.</td>
 </tr>
 </table>
+
+# **UC03**
+
+# **UC04**
+
+# **UC05**
 
 <table>
 <tr>
@@ -215,6 +225,8 @@ A2 – Server error
 </tr>
 </table>
 
+# **UC06**
+
 <table>
 <tr>
 <th>User Case</th>
@@ -286,6 +298,8 @@ A2 – Server error
 </tr>
 </table>
 
+# **UC07**
+
 <table>
 <tr>
 <th>User Case</th>
@@ -346,6 +360,18 @@ A2 – Server error
 <td>The user can now view both updated and previously created transactions.</td>
 </tr>
 </table>
+
+# **UC08**
+
+# **UC09**
+
+# **UC10**
+
+# **UC11**
+
+# **UC12**
+
+# **UC13**
 
 <table>
 <tr>
@@ -417,3 +443,20 @@ A2 – Server error
 </tr>
 </table>
 
+# **UC14**
+
+# **UC15**
+
+# **UC16**
+
+# **UC17**
+
+# **UC18**
+
+# **UC19**
+
+# **UC20**
+
+# **UC21**
+
+# **UC22**
