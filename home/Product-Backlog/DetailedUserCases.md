@@ -150,7 +150,193 @@ A2 – Server error
 
 # **UC03**
 
+<table>
+<tr>
+<th>User Case</th>
+<th>Description</th>
+<th></th>
+</tr>
+<tr>
+<td>Name</td>
+<td>Recover Password</td>
+<td></td>
+</tr>
+<tr>
+<td>ID</td>
+<td>UC03</td>
+<td></td>
+</tr>
+<tr>
+<td>Author</td>
+<td>Marc</td>
+<td></td>
+</tr>
+<tr>
+<td>Date</td>
+<td>15/04/2026</td>
+<td></td>
+</tr>
+<tr>
+<td>Description</td>
+<td>As an user, I want to recover my password when I forget it, so that I can regain access to my account.</td>
+<td></td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>User</td>
+<td></td>
+</tr>
+<tr>
+<td>Preconditions</td>
+<td>User is not logged in. The user has a registered email.</td>
+<td></td>
+</tr>
+<tr>
+<td>Normal Flux</td>
+<td>
+
+ 1. The user clicks on the **"Forgot Password"** link on the login screen.
+ 2. The system displays a form asking for the registered email address
+ 3. The user enters their email address and submits the form.
+ 4. The system validates that the email exists in the database.
+ 5. The system generates a unique, time‑limited password reset token.
+ 6. The system sends an email to the user’s address containing a password reset link (with the token).
+ 7. The system displays a confirmation message: "If the email exists in our records, you will receive a password reset link."
+ 8. The user opens the email and clicks the reset link.
+ 9. The system verifies the token (validity, not expired, not used).
+10. The system displays a form to enter a new password (and confirm it).
+11. The user enters a new password and submits.
+12. The system validates the new password (strength, confirmation match).
+13. The system updates the user’s password in the database.
+14. The system invalidates the token (so it cannot be reused).
+15. The system redirects the user to the login screen.
+</td>
+<td></td>
+</tr>
+<tr>
+<td>Alternative Flux</td>
+<td>
+
+**The user enters an email not registered in the system.**
+
+**The reset token has expired.**
+
+**The user requests multiple reset links in a short time.**
+
+**The user cancels the process at any step.**
+</td>
+<td></td>
+</tr>
+<tr>
+<td>PostConditions</td>
+<td>
+
+* If successful: The user's password is updated. The user can log in with the new password. Old password is no longer valid.
+* If unsuccessful (e.g., email not found, token expired): No changes are made to the account.
+</td>
+<td></td>
+</tr>
+<tr>
+<td>Exceptions</td>
+<td>
+
+**Email not found**
+
+**Reset token expired**
+
+**Email delivery failure**
+
+**Network or server error**
+
+**Weak new password**
+</td>
+<td></td>
+</tr>
+</table>
+
 # **UC04**
+
+<table>
+<tr>
+<th>User Case</th>
+<th>Description</th>
+<th></th>
+</tr>
+<tr>
+<td>Name</td>
+<td>Logout</td>
+<td></td>
+</tr>
+<tr>
+<td>ID</td>
+<td>UC04</td>
+<td></td>
+</tr>
+<tr>
+<td>Author</td>
+<td>Marc</td>
+<td></td>
+</tr>
+<tr>
+<td>Date</td>
+<td>15/04/2026</td>
+<td></td>
+</tr>
+<tr>
+<td>Description</td>
+<td>As a user, I want to be able to close access to my account to protect my data.</td>
+<td></td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>User</td>
+<td></td>
+</tr>
+<tr>
+<td>Preconditions</td>
+<td>User must be logged in.</td>
+<td></td>
+</tr>
+<tr>
+<td>Normal Flux</td>
+<td>
+
+1. The user, while inside the application with an active session, locates and clicks the **"Logout"** button.
+2. The system sends a request to the server to invalidate the current session (delete token, destroy session on the backend).
+3. The server confirms the invalidation.
+4. The system clears all authentication data on the client side (cookies, localStorage, sessionStorage, etc.).
+5. The system redirects the user to the home page or login screen.
+</td>
+<td></td>
+</tr>
+<tr>
+<td>Alternative Flux</td>
+<td>
+
+**The user manually deletes browsing data**
+</td>
+<td></td>
+</tr>
+<tr>
+<td>PostConditions</td>
+<td>The user's session is invalidated. The system redirects to the home or login page. Access to protected resources is no longer allowed.</td>
+<td></td>
+</tr>
+<tr>
+<td>Exceptions</td>
+<td>
+
+**Session already expired or invalid**
+
+**Network or server error**
+
+**Token already revoked**
+
+**Failure to clear local storage**
+</td>
+<td></td>
+</tr>
+</table>
 
 # **UC05**
 
@@ -367,6 +553,64 @@ A2 – Server error
 
 # **UC10**
 
+<table>
+<tr>
+<th>User Case</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>New Category</td>
+</tr>
+<tr>
+<td>ID</td>
+<td>UC10</td>
+</tr>
+<tr>
+<td>Author</td>
+<td>Jeremy</td>
+</tr>
+<tr>
+<td>Date</td>
+<td>15/04/26</td>
+</tr>
+<tr>
+<td>Description</td>
+<td>As a user I want to be able to create new Categorys to use them with my Transactions</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>User</td>
+</tr>
+<tr>
+<td>Preconditions</td>
+<td>The user has to be logged in</td>
+</tr>
+<tr>
+<td>Normal Flux:</td>
+<td>
+
+1.a The user enters to the 'Categories' section and clicks the 'New Category' Button
+
+1.b The user clicks 'add new Category' on the transaction form
+
+2\. The transaction form is displayed.
+
+3\. The user completes the fields and submits the 'create' button
+
+4\. The server creates the category.
+</td>
+</tr>
+<tr>
+<td>Alternative Flux:</td>
+<td></td>
+</tr>
+<tr>
+<td>Postcondition</td>
+<td>The new category is created in the database with the user_id of the user</td>
+</tr>
+</table>
+
 # **UC11**
 
 # **UC12**
@@ -456,6 +700,83 @@ A2 – Server error
 # **UC19**
 
 # **UC20**
+
+<table>
+<tr>
+<th>User Case</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>Update Profile Data</td>
+</tr>
+<tr>
+<td>ID</td>
+<td>UC20</td>
+</tr>
+<tr>
+<td>Author</td>
+<td>Marc</td>
+</tr>
+<tr>
+<td>Date</td>
+<td>15/04/2026</td>
+</tr>
+<tr>
+<td>Description</td>
+<td>As a user, I want to update my personal profile information (e.g., name, email, phone) to keep my data accurate and up to date.</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>User</td>
+</tr>
+<tr>
+<td>Preconditions</td>
+<td>User must be logged in</td>
+</tr>
+<tr>
+<td>Normal Flux</td>
+<td>
+
+1. The user navigates to the profile section of the application.
+2. The system displays the current profile data in editable fields.
+3. The user modifies one or more fields (e.g., name, email, phone number).
+4. The user clicks the **"Save"** or **"Update Profile"** button.
+5. The system validates the new data (format, uniqueness, required fields, etc.).
+6. The system sends an update request to the server with the new profile data.
+7. The server validates the data again, updates the user's profile in the database, and returns a success response.
+8. The system refreshes the displayed profile data with the new values.
+</td>
+</tr>
+<tr>
+<td>Alternative Flux</td>
+<td>
+
+**The user cancels the update** (clicks "Cancel" or closes the form).
+
+**The user clears all browsing data before saving** (cookies, cache, etc.).
+</td>
+</tr>
+<tr>
+<td>PostConditions</td>
+<td>
+
+* The user's profile data is updated in the database.
+* The new data is reflected in the user's profile view and any subsequent sessions.
+</td>
+</tr>
+<tr>
+<td>Exceptions</td>
+<td>
+
+**Invalid input data**
+
+**Email already in use**
+
+**Network or server error**
+</td>
+</tr>
+</table>
 
 # **UC21**
 
