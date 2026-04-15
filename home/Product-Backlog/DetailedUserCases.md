@@ -689,6 +689,76 @@ A2 – Server error
 
 # **UC14**
 
+<table>
+<tr>
+<th>User Case</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>Delete Goal</td>
+</tr>
+<tr>
+<td>ID</td>
+<td>UC14</td>
+</tr>
+<tr>
+<td>Author</td>
+<td>Eduardo</td>
+</tr>
+<tr>
+<td>Date</td>
+<td>15/04/2026</td>
+</tr>
+<tr>
+<td>Description</td>
+<td>As a user, I want to delete financial goals that I no longer need so I can keep my goals list organized and up to date.</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>User</td>
+</tr>
+<tr>
+<td>Preconditions</td>
+<td>User has an active account and can access to the dashboard</td>
+</tr>
+<tr>
+<td>Normal flux:</td>
+<td>
+
+1. The user navigates to the financial goals section.
+2. The user selects a financial goal from the list.
+3. The user clicks the "Delete" icon.
+4. The system prompts the user to confirm the deletion.
+5. The user confirms the action.
+6. The system deletes the selected financial goal.
+7. The system confirms that the goal has been successfully deleted.
+8. The updated goals list is displayed.
+</td>
+</tr>
+<tr>
+<td>Alternative flux</td>
+<td>
+
+**A1. User Cancels Deletion**
+
+1. In step 5, the user chooses not to confirm the deletion.
+2. The system cancels the operation.
+3. The user is returned to the goals list without changes.
+
+**A2. Goal Not Found**
+
+1. In step 7, the system cannot find the selected goal.
+2. The system displays an error message.
+3. The goals list is refreshed.
+</td>
+</tr>
+<tr>
+<td>PostConditios</td>
+<td>The user can view previously created goals.</td>
+</tr>
+</table>
+
 # **UC15**
 
 # **UC16**
