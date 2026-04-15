@@ -10,6 +10,155 @@ title: DetailedUseCases
 </tr>
 <tr>
 <td>Name</td>
+<td>Login</td>
+</tr>
+<tr>
+<td>ID</td>
+<td>UC01</td>
+</tr>
+<tr>
+<td>Author</td>
+<td>Jeremy</td>
+</tr>
+<tr>
+<td>Date</td>
+<td>15/04/2026</td>
+</tr>
+<tr>
+<td>Description</td>
+<td>As a Guest I want to be able to login into the platform to acces into the dashboard.</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>Guest</td>
+</tr>
+<tr>
+<td>Preconditions</td>
+<td>Guest must not be logged in.</td>
+</tr>
+<tr>
+<td>Normal Flux:</td>
+<td>
+
+1.The guest clicks the 'login' button
+
+2.The login form is displayed.
+
+3.The guest put his email and password and clicks the submit button
+
+4.The submit buttons is enabled once the fields are completed
+
+6.The server validates the credentials
+
+7.The user is redirected to the dashboard
+</td>
+</tr>
+<tr>
+<td>Altermative Flux:</td>
+<td>
+
+A1 – Invalid credentials
+
+1.The guest enters incorrect email or password.
+
+2.The server returns an authentication error.
+
+3.The system displays an error message: "Invalid email or password".
+
+4.The guest remains on the login page.
+
+A2 – Server error
+
+1.The guest submits the login form.
+
+2.The server fails to respond or returns an error.
+
+3.The system displays a generic error message.
+
+4.The guest remains on the login page.
+</td>
+</tr>
+<tr>
+<td>Postcondition</td>
+<td>The guest will have the token and username in his localStorage.</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<th>User Case</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>Register</td>
+</tr>
+<tr>
+<td>ID</td>
+<td>UC02</td>
+</tr>
+<tr>
+<td>Author</td>
+<td>Marc</td>
+</tr>
+<tr>
+<td>Date</td>
+<td>15/04/2026</td>
+</tr>
+<tr>
+<td>Description</td>
+<td>As a guest, I want to create a new account in the system so that I can access protected features and personalize my experience.</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>Guest</td>
+</tr>
+<tr>
+<td>Preconditions</td>
+<td>The user is not logged in. The user has no existing account.</td>
+</tr>
+<tr>
+<td>Normal flux:</td>
+<td>
+
+1. The guest clicks "Sign Up".
+2. The system displays a registration form with required fields.
+3. The guest fills in all required fields.
+4. The guest clicks the **"Register"** button.
+5. The system validates the input data.
+6. The system checks if the email andusername are already registered.
+7. The system creates a new user account in the database.
+8. The system generates a verification token.
+9. The system redirects the guest to the dashboard page
+</td>
+</tr>
+<tr>
+<td>Alternative flux</td>
+<td>
+
+**The guest cancels registration**
+
+**The guest enters an email that is already registered**
+
+**The guest leaves required fields empty or enters invalid data**
+</td>
+</tr>
+<tr>
+<td>PostConditios</td>
+<td>
+
+* A new user account is created.
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<th>User Case</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
 <td>Register</td>
 </tr>
 <tr>
