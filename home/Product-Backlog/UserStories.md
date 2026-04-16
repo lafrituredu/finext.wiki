@@ -66,42 +66,44 @@
 > **US15**\
 > As a user, I want to track the progress of my goals so I know how much I have left to achieve them.
 
+> **US16**\
+> As a user, I want to delete financial goals that I no longer need so I can keep my goals list organized and up to date.
 ---
 
 ### **Tax Features (Freelancers)**
 
-> **US16**\
+> **US17**\
 > As a freelancer, I want to estimate my taxes (VAT and income tax) so I can anticipate my tax obligations.
 
-> **US17**\
+> **US18**\
 > As a freelancer, I want to review my tax data grouped by quarters to simplify tax management.
 
 ---
 
 ### **Reports**
 
-> **US18**\
+> **US19**\
 > As a user, I want to generate PDF reports with income and expense charts so I can analyze my financial situation.
 
 ---
 
 ### **Role Management**
 
-> **US19**\
+> **US20**\
 > As a manager, I want to request access to client accounts so I can manage them.
 
-> **US20**\
+> **US21**\
 > As a manager, I want to manage my clients’ finances so I can help them administer their money.
 
-> **US21**\
+> **US22**\
 > As a user, I want to grant a manager access to my account so they can manage my finances.
 
 ### Extras
 
-> **US22**
+> **US23**
 >
 > As a user, I want to change my profile data so I can update my data.
 
-> **US23**
+> **US24**
 >
 > As a user, I want to be able to customize my profile so I can organize it.
