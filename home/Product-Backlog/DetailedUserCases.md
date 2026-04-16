@@ -497,6 +497,70 @@ A2 – Server error
 
 # **UC08**
 
+<table>
+<tr>
+<th>User Case</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>New Recurring Transaction</td>
+</tr>
+<tr>
+<td>ID</td>
+<td>UC08</td>
+</tr>
+<tr>
+<td>Author</td>
+<td>Marc</td>
+</tr>
+<tr>
+<td>Date</td>
+<td>16/04/26</td>
+</tr>
+<tr>
+<td>Description</td>
+<td>As a user, I want to create a recurring transaction (e.g., subscription, rent, salary) so that it is automatically recorded periodically without manual entry.</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>User</td>
+</tr>
+<tr>
+<td>Preconditions</td>
+<td>User is logged in.</td>
+</tr>
+<tr>
+<td>Normal Flux:</td>
+<td>
+
+1. User clicks **"New Recurring Transaction"**.
+2. System shows form.
+3. User fills data and clicks **Save**.
+4. System validates.
+5. System creates recurring schedule and stores first pending occurrence.
+6. System confirms: "Recurring transaction created."
+</td>
+</tr>
+<tr>
+<td>Alternative Flux:</td>
+<td>
+
+* **User cancels** → Form closes, no save.
+* **User chooses custom frequency** → System allows custom days/months.
+</td>
+</tr>
+<tr>
+<td>Postcondition</td>
+<td>
+
+* Recurring transaction is scheduled.
+* Next occurrence is added to pending transactions list.
+* System will auto-create transactions on scheduled dates.
+</td>
+</tr>
+</table>
+
 # **UC09**
 
 <table>
@@ -1035,7 +1099,131 @@ A1 – No data available
 
 # **UC17**
 
+<table>
+<tr>
+<th>User Case</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>Generate Tax Estimation</td>
+</tr>
+<tr>
+<td>ID</td>
+<td>UC17</td>
+</tr>
+<tr>
+<td>Author</td>
+<td>Marc</td>
+</tr>
+<tr>
+<td>Date</td>
+<td>16/04/26</td>
+</tr>
+<tr>
+<td>Description</td>
+<td>As an user, I want to generate an estimated tax calculation based on my income and expenses so that I can plan my tax payments.</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>User</td>
+</tr>
+<tr>
+<td>Preconditions</td>
+<td>User has recorded transactions (income/expenses) for the selected period.</td>
+</tr>
+<tr>
+<td>Normal Flux:</td>
+<td>
+
+1. User clicks **"Tax Estimation"**.
+2. System prompts for tax year or period (quarter, semester, year).
+3. User selects period and clicks **Generate**.
+4. System aggregates income and expenses, applies tax rules (e.g., percentage, deductions).
+5. System displays estimation (estimated tax due, deductions applied).
+6. User can export or save the estimation.
+</td>
+</tr>
+<tr>
+<td>Alternative Flux:</td>
+<td>
+
+* **No transactions in period** → Show message "No data available for estimation".
+</td>
+</tr>
+<tr>
+<td>Postcondition</td>
+<td>
+
+* Tax estimation is displayed and can be exported.
+* No actual tax filing occurs.
+</td>
+</tr>
+</table>
+
 # **UC18**
+
+<table>
+<tr>
+<th>User Case</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>Generate Quarter Report</td>
+</tr>
+<tr>
+<td>ID</td>
+<td>UC18</td>
+</tr>
+<tr>
+<td>Author</td>
+<td>Marc</td>
+</tr>
+<tr>
+<td>Date</td>
+<td>16/04/26</td>
+</tr>
+<tr>
+<td>Description</td>
+<td>As a user, I want to generate a financial report for a specific quarter (summary of income, expenses, balance) to review my performance.</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>User(autonomous)</td>
+</tr>
+<tr>
+<td>Preconditions</td>
+<td>User(autonomous) has transactions recorded within the selected quarter.</td>
+</tr>
+<tr>
+<td>Normal Flux:</td>
+<td>
+
+1. User(autonomous) navigates to **"Reports"** and selects **"Quarter Report"**.
+2. System asks for year and quarter (Q1, Q2, Q3, Q4).
+3. User selects and clicks **Generate**.
+4. System calculates totals (income, expenses, net balance) for that quarter.
+5. System displays report (chart/table) with breakdown by category.
+6. User can export or print the report.
+</td>
+</tr>
+<tr>
+<td>Alternative Flux:</td>
+<td>
+
+* **No transactions in quarter** → Show message "No data for this quarter".
+</td>
+</tr>
+<tr>
+<td>Postcondition</td>
+<td>
+
+* Quarter report is generated and available for export.
+* Report can be saved as PDF/CSV/Excel.
+</td>
+</tr>
+</table>
 
 # **UC19**
 
@@ -1250,3 +1438,7 @@ A1 – No data available
 </table>
 
 # **UC22**
+
+# **UC23**
+
+# **UC24**
