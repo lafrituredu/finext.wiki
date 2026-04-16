@@ -101,7 +101,9 @@
 ### Extras
 
 > **US23**
+>
 > As a user, I want to change my profile data so I can update my data.
 
 > **US24**
+>
 > As a user, I want to be able to customize my profile so I can organize it.
