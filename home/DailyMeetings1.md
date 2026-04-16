@@ -1,6 +1,14 @@
 ---
 title: "\U0001F4C5 Daily Meetings [Sprint 1]"
 ---
+## 16/04/2026
+
+| Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
+|--------|----------------------------------------|-----------------------------|-----------------------------------------|
+| Eduardo Rubio | Empezar detailed use cases. | Acabar los detailed use cases. | No |
+| Jeremy Intriago | Empezar detailed use cases. | Acabar los detailed use cases. | No |
+| Marc Gilvert | \- | \- | \- |
+
 ## 15/04/2026
 
 | Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
