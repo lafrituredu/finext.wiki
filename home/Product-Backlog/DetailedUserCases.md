@@ -603,7 +603,18 @@ A2 – Server error
 </tr>
 <tr>
 <td>Alternative Flux:</td>
-<td></td>
+<td>
+
+A1 - System error
+
+1\. The user submits the button
+
+2.The server cannot create the category
+
+3.The system displays the error
+
+4.The user stays on the form
+</td>
 </tr>
 <tr>
 <td>Postcondition</td>
