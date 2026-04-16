@@ -154,42 +154,34 @@ A2 – Server error
 <tr>
 <th>User Case</th>
 <th>Description</th>
-<th></th>
 </tr>
 <tr>
 <td>Name</td>
 <td>Recover Password</td>
-<td></td>
 </tr>
 <tr>
 <td>ID</td>
 <td>UC03</td>
-<td></td>
 </tr>
 <tr>
 <td>Author</td>
 <td>Marc</td>
-<td></td>
 </tr>
 <tr>
 <td>Date</td>
 <td>15/04/2026</td>
-<td></td>
 </tr>
 <tr>
 <td>Description</td>
 <td>As an user, I want to recover my password when I forget it, so that I can regain access to my account.</td>
-<td></td>
 </tr>
 <tr>
 <td>Actors</td>
 <td>User</td>
-<td></td>
 </tr>
 <tr>
 <td>Preconditions</td>
 <td>User is not logged in. The user has a registered email.</td>
-<td></td>
 </tr>
 <tr>
 <td>Normal Flux</td>
@@ -211,7 +203,6 @@ A2 – Server error
 14. The system invalidates the token (so it cannot be reused).
 15. The system redirects the user to the login screen.
 </td>
-<td></td>
 </tr>
 <tr>
 <td>Alternative Flux</td>
@@ -225,7 +216,6 @@ A2 – Server error
 
 **The user cancels the process at any step.**
 </td>
-<td></td>
 </tr>
 <tr>
 <td>PostConditions</td>
@@ -234,7 +224,6 @@ A2 – Server error
 * If successful: The user's password is updated. The user can log in with the new password. Old password is no longer valid.
 * If unsuccessful (e.g., email not found, token expired): No changes are made to the account.
 </td>
-<td></td>
 </tr>
 <tr>
 <td>Exceptions</td>
@@ -250,7 +239,6 @@ A2 – Server error
 
 **Weak new password**
 </td>
-<td></td>
 </tr>
 </table>
 
@@ -260,42 +248,34 @@ A2 – Server error
 <tr>
 <th>User Case</th>
 <th>Description</th>
-<th></th>
 </tr>
 <tr>
 <td>Name</td>
 <td>Logout</td>
-<td></td>
 </tr>
 <tr>
 <td>ID</td>
 <td>UC04</td>
-<td></td>
 </tr>
 <tr>
 <td>Author</td>
 <td>Marc</td>
-<td></td>
 </tr>
 <tr>
 <td>Date</td>
 <td>15/04/2026</td>
-<td></td>
 </tr>
 <tr>
 <td>Description</td>
 <td>As a user, I want to be able to close access to my account to protect my data.</td>
-<td></td>
 </tr>
 <tr>
 <td>Actors</td>
 <td>User</td>
-<td></td>
 </tr>
 <tr>
 <td>Preconditions</td>
 <td>User must be logged in.</td>
-<td></td>
 </tr>
 <tr>
 <td>Normal Flux</td>
@@ -307,7 +287,6 @@ A2 – Server error
 4. The system clears all authentication data on the client side (cookies, localStorage, sessionStorage, etc.).
 5. The system redirects the user to the home page or login screen.
 </td>
-<td></td>
 </tr>
 <tr>
 <td>Alternative Flux</td>
@@ -315,12 +294,10 @@ A2 – Server error
 
 **The user manually deletes browsing data**
 </td>
-<td></td>
 </tr>
 <tr>
 <td>PostConditions</td>
 <td>The user's session is invalidated. The system redirects to the home or login page. Access to protected resources is no longer allowed.</td>
-<td></td>
 </tr>
 <tr>
 <td>Exceptions</td>
@@ -334,7 +311,6 @@ A2 – Server error
 
 **Failure to clear local storage**
 </td>
-<td></td>
 </tr>
 </table>
 
