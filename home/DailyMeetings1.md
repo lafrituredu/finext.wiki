@@ -7,7 +7,7 @@ title: "\U0001F4C5 Daily Meetings [Sprint 1]"
 |--------|----------------------------------------|-----------------------------|-----------------------------------------|
 | Eduardo Rubio | Empezar detailed use cases. | Acabar los detailed use cases. | No |
 | Jeremy Intriago | Empezar detailed use cases. | Acabar los detailed use cases. | No |
-| Marc Gilvert | \- | \- | \- |
+| Marc Gilvert | Empezar detailed use cases. | Corregir token para validarlo correctamente, Acabar los detailed use cases. | \-4h horas por tener q quedarme en casa esperando para arreglar telefonillo |
 
 ## 15/04/2026
 
