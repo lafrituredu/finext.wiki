@@ -748,6 +748,70 @@ A1 - System error
 
 # **UC12**
 
+<table>
+<tr>
+<th>User Case</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>Delete Category</td>
+</tr>
+<tr>
+<td>ID</td>
+<td>UC11</td>
+</tr>
+<tr>
+<td>Author</td>
+<td>Jeremy</td>
+</tr>
+<tr>
+<td>Date</td>
+<td>15/04/26</td>
+</tr>
+<tr>
+<td>Description</td>
+<td>As a user, I want to update my categories so that I can modify their name.</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>User</td>
+</tr>
+<tr>
+<td>Preconditions</td>
+<td>The user has to be in the Categories page</td>
+</tr>
+<tr>
+<td>Normal Flux:</td>
+<td>
+
+1. The user clicks the edit icon on the category they want to update
+2. The system displays the edit form with the current category data
+3. The user modifies the category name
+4. The user clicks the save button
+5. The server updates the category
+6. The page shows the updated categories list
+7. The user remains on the page
+</td>
+</tr>
+<tr>
+<td>Alternative Flux:</td>
+<td>
+
+A1 - Invalid data
+
+1. The user submits invalid or empty data
+2. The server returns a validation error
+3. The system displays an error message
+4. The user remains on the edit form
+</td>
+</tr>
+<tr>
+<td>Postcondition</td>
+<td>The category is updated with the new data provided by the user</td>
+</tr>
+</table>
+
 # **UC13**
 
 <table>
