@@ -958,6 +958,69 @@ A1 - Invalid data
 
 # **UC15**
 
+<table>
+<tr>
+<th>User Case</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>Accept/Decline Manager Access</td>
+</tr>
+<tr>
+<td>ID</td>
+<td>UC15</td>
+</tr>
+<tr>
+<td>Author</td>
+<td>Marc</td>
+</tr>
+<tr>
+<td>Date</td>
+<td>15/04/2026</td>
+</tr>
+<tr>
+<td>Description</td>
+<td>As a user, I want to accept or decline a manager’s request to access my account so that I can control who manages my data.</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>User</td>
+</tr>
+<tr>
+<td>Preconditions</td>
+<td>As a user, I want to accept or decline a manager’s request to access my account so that I can control who manages my data.</td>
+</tr>
+<tr>
+<td>Normal flux:</td>
+<td>
+
+1. User receives notification of pending manager access request.
+2. User opens request details (manager name, reason, duration).
+3. User clicks **Approve** or **Decline**.
+4. System registers the decision, logs it, and notifies the manager.
+5. If approved, manager gains access. If declined, request is closed.
+</td>
+</tr>
+<tr>
+<td>Alternative flux</td>
+<td>
+
+* **Request expired** → System shows “Request no longer valid”.
+* **User does nothing** → Request expires automatically after time limit.
+</td>
+</tr>
+<tr>
+<td>PostConditios</td>
+<td>
+
+* Request is resolved (approved or declined).
+* Manager is notified of the final decision.
+* Audit log updated.
+</td>
+</tr>
+</table>
+
 # **UC16**
 
 <table>
@@ -1027,6 +1090,70 @@ A1 – No data available
 # **UC18**
 
 # **UC19**
+
+<table>
+<tr>
+<th>User Case</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>Request Client</td>
+</tr>
+<tr>
+<td>ID</td>
+<td>UC19</td>
+</tr>
+<tr>
+<td>Author</td>
+<td>Marc</td>
+</tr>
+<tr>
+<td>Date</td>
+<td>15/04/2026</td>
+</tr>
+<tr>
+<td>Description</td>
+<td>As a manager, I want to request access to a user's account so that I can manage it on their behalf.</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>Manager</td>
+</tr>
+<tr>
+<td>Preconditions</td>
+<td>Manager is logged in. Target user account exists.</td>
+</tr>
+<tr>
+<td>Normal flux:</td>
+<td>
+
+1. Manager searches for the target user (by email).
+2. Manager clicks **"Request access"** button.
+3. System sends a notification to the user requesting permission.
+4. User approves the request.
+5. System grants temporary/limited access to the manager.
+6. System logs the access for audit purposes.
+</td>
+</tr>
+<tr>
+<td>Alternative flux</td>
+<td>
+
+* **User rejects request** -\> Manager notified, no access granted.
+* **User does not respond** -\> Request expires after X hours/days.
+* **Manager cancels request** -\> Request removed, user not notified.
+</td>
+</tr>
+<tr>
+<td>PostConditios</td>
+<td>
+
+* Manager gains access to manage the user's account (with restrictions).
+* User can revoke access at any time.
+</td>
+</tr>
+</table>
 
 # **UC20**
 
@@ -1108,5 +1235,70 @@ A1 – No data available
 </table>
 
 # **UC21**
+
+<table>
+<tr>
+<th>User Case</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>Customize Grid Profile</td>
+</tr>
+<tr>
+<td>ID</td>
+<td>UC21</td>
+</tr>
+<tr>
+<td>Author</td>
+<td>Marc</td>
+</tr>
+<tr>
+<td>Date</td>
+<td>15/04/2026</td>
+</tr>
+<tr>
+<td>Description</td>
+<td>As a user, I want to customize the grid layout of my profile (e.g., order, visibility, or arrangement of sections/widgets) so that I can view the most relevant information first.</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>User</td>
+</tr>
+<tr>
+<td>Preconditions</td>
+<td>User is logged in. Profile grid is displayed in customizable mode.</td>
+</tr>
+<tr>
+<td>Normal flux:</td>
+<td>
+
+1. User clicks **"Customize grid"** on profile.
+2. System enters edit mode, showing drag-and-drop handles or visibility toggles.
+3. User rearranges grid items (drag/drop) or hides/shows sections.
+4. User clicks **Save**.
+5. System stores the new grid configuration (per user).
+6. System reloads profile with customized layout.
+</td>
+</tr>
+<tr>
+<td>Alternative flux</td>
+<td>
+
+* **User clicks Cancel** → Discards changes, exits edit mode.
+* **User resets to default** → Restores original grid layout.
+* **User removes all items** → Shows empty grid with message “Add sections”.
+</td>
+</tr>
+<tr>
+<td>PostConditios</td>
+<td>
+
+* Grid layout is saved for the user.
+* Future visits show the customized layout.
+* Other users see their own customizations (not affected).
+</td>
+</tr>
+</table>
 
 # **UC22**
