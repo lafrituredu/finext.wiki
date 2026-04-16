@@ -960,6 +960,68 @@ A1 - Invalid data
 
 # **UC16**
 
+<table>
+<tr>
+<th>User Case</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>Delete Category</td>
+</tr>
+<tr>
+<td>ID</td>
+<td>UC16</td>
+</tr>
+<tr>
+<td>Author</td>
+<td>Jeremy</td>
+</tr>
+<tr>
+<td>Date</td>
+<td>15/04/26</td>
+</tr>
+<tr>
+<td>Description</td>
+<td>As a user, I want to generate a PDF of my finances so that I can track and save the history of my finances.</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>User</td>
+</tr>
+<tr>
+<td>Preconditions</td>
+<td>The user has to be in the Reports page</td>
+</tr>
+<tr>
+<td>Normal Flux:</td>
+<td>
+
+1. The user selects the options (Months,Type of income, by type of category, etc..) for the pdf to generate
+2. Submits the button 'generate PDF'
+3. The server obtains all the data and generates the pdf ready to download
+4. The user browser downloads the file
+5. The user remains on the page
+</td>
+</tr>
+<tr>
+<td>Alternative Flux:</td>
+<td>
+
+A1 – No data available
+
+1. The user selects filters with no matching data
+2. The server returns an empty result
+3. The system displays a message: "No data available for the selected filters"
+4. The PDF is not generated The user remains on the page
+</td>
+</tr>
+<tr>
+<td>Postcondition</td>
+<td>The PDF file is generated and downloaded if data is available</td>
+</tr>
+</table>
+
 # **UC17**
 
 # **UC18**
