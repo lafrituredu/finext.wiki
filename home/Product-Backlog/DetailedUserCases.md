@@ -686,6 +686,66 @@ A1 - System error
 
 # **UC11**
 
+<table>
+<tr>
+<th>User Case</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>Delete Category</td>
+</tr>
+<tr>
+<td>ID</td>
+<td>UC11</td>
+</tr>
+<tr>
+<td>Author</td>
+<td>Jeremy</td>
+</tr>
+<tr>
+<td>Date</td>
+<td>15/04/26</td>
+</tr>
+<tr>
+<td>Description</td>
+<td>As a user, I want to delete my categories so that I can remove the categories I don't use</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>User</td>
+</tr>
+<tr>
+<td>Preconditions</td>
+<td>The user has to be in the Categories page</td>
+</tr>
+<tr>
+<td>Normal Flux:</td>
+<td>
+
+1. The user clicks the remove icon on the Category he wants to delete
+2. The server deletes the category
+3. The page shows the Categorys list without the deleted one
+4. User remains on the page
+</td>
+</tr>
+<tr>
+<td>Alternative Flux:</td>
+<td>
+
+A1 - System error
+
+2. The server cannot resolve the delete request
+3. The system displays the error
+4. User remains on the page
+</td>
+</tr>
+<tr>
+<td>Postcondition</td>
+<td>The category is deleted and the column category_id on the transactions related should be setted on null</td>
+</tr>
+</table>
+
 # **UC12**
 
 # **UC13**
