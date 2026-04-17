@@ -7,7 +7,7 @@ title: "\U0001F4C5 Daily Meetings [Sprint 1]"
 |--------|----------------------------------------|-----------------------------|-----------------------------------------|
 | Eduardo Rubio | Trabajar en el sistema de notificaciones y añadir un componente para confirmar eliminar transaccion. | Trabajar en recoger las transacciones por usuario y si tengo tiempo en el formulario de transacciones | No |
 | Jeremy Intriago | Arreglo el crud de categorias, hizo unos cuantos detailed use cases y la vista tabla de categorias | Create categories. | No |
-| Marc Gilvert | Detailed use cases y validacion de token | Arreglar errores del loading. | No |
+| Marc Gilvert | Detailed use cases y validacion de token | Arreglar errores del loading yempezar a trabajar con paginas legales | No |
 
 ## 16/04/2026
 
