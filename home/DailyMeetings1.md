@@ -1,13 +1,21 @@
 ---
 title: "\U0001F4C5 Daily Meetings [Sprint 1]"
 ---
+## 20/04/2026
+
+| Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
+|--------|----------------------------------------|-----------------------------|-----------------------------------------|
+| Eduardo Rubio | Terminar el formulario de transacciones, y poder crearlas. | Darle estilo al formulario y trabajar en la documentación del proyecto (test cases). | No |
+| Jeremy Intriago | Poder crear categorías desde un formulario y ver las categorías creadas (por user_id). | Test cases. | No |
+| Marc Gilvert | Arreglar errores del loading y empezar a trabajar en las paginas legales. | Test cases. | No |
+
 ## 17/04/2026
 
 | Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
 |--------|----------------------------------------|-----------------------------|-----------------------------------------|
-| Eduardo Rubio | Trabajar en el sistema de notificaciones y añadir un componente para confirmar eliminar transaccion. | Trabajar en recoger las transacciones por usuario y si tengo tiempo en el formulario de transacciones | No |
-| Jeremy Intriago | Arreglo el crud de categorias, hizo unos cuantos detailed use cases y la vista tabla de categorias | Create categories. | No |
-| Marc Gilvert | Detailed use cases y validacion de token | Arreglar errores del loading yempezar a trabajar con paginas legales | No |
+| Eduardo Rubio | Trabajar en el sistema de notificaciones y añadir un componente para confirmar eliminar transaccion. | Trabajar en recoger las transacciones por usuario y si tengo tiempo en el formulario de transacciones. | No |
+| Jeremy Intriago | Arreglo el crud de categorias, hizo unos cuantos detailed use cases y la vista tabla de categorias. | Create categories. | No |
+| Marc Gilvert | Detailed use cases y validacion de token. | Arreglar errores del loading yempezar a trabajar con paginas legales. | No |
 
 ## 16/04/2026
 
