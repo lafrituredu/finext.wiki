@@ -2,7 +2,7 @@
 
 **GESTORES** (user_id (PK+FK))
 
-**AUTONOMOS** (user_id (PK+FK), birth_date, modulo_iva, civil_state, company, irpf)
+**AUTONOMOS** (user_id (PK+FK),dni, birth_date, modulo_iva, civil_state, company, irpf)
 
 **GOALS** (id (PK), user_id (FK), name, target_amount, start_date, end_date, completed)
 
@@ -29,7 +29,7 @@ username VARCHAR(50) UNIQUE,\
 email VARCHAR(100) UNIQUE,\
 password VARCHAR(100),\
 full_name VARCHAR(100),\
-phone_number VARCHAR(20),\
+phone_number VARCHAR(20),                                                                                                                                         avatar VARCHAR(50)\
 rol ENUM('gestor','autonomo'),\
 PRIMARY KEY(id)\
 )
@@ -50,7 +50,7 @@ FOREIGN KEY(user_id) REFERENCES USER(id)\
 
 (\
 user_id INT,\
-birth_date DATE,\
+birth_date DATE,                                                                                                                                                                          dni VARCHAR(9),\
 modulo_iva DECIMAL(5,2),\
 civil_state ENUM('soltero','casado','divorciado', 'separado','viudo','pareja_de_hecho'),\
 company VARCHAR(100),\
