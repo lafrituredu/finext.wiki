@@ -1,6 +1,14 @@
 ---
 title: "\U0001F4C5 Daily Meetings [Sprint 1]"
 ---
+## 21/04/2026
+
+| Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
+|--------|----------------------------------------|-----------------------------|-----------------------------------------|
+| Eduardo Rubio | Crear transacciones | Acabar el transaction Edit | Charla CFGS -1 h |
+| Jeremy Intriago | Detailed User Cases | Retoques en el home y preparar la entrega | Charla CFGS -1 h |
+| Marc Gilvert | Arreglar el loading | - | Formaciones trabajo |
+
 ## 20/04/2026
 
 | Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
