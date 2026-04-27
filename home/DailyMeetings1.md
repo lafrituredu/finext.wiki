@@ -1,14 +1,6 @@
 ---
 title: "\U0001F4C5 Daily Meetings [Sprint 1]"
 ---
-## 22/04/2026
-
-| Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
-|--------|----------------------------------------|-----------------------------|-----------------------------------------|
-| Eduardo Rubio | Acabar el "edit" de transacciones | Trabajar en el diseño del formulario de transacciones. | No |
-| Jeremy Intriago | Ultimos retoques en diferentes componentes como home o transactions, preparar & entregar sprint 1. | \- | Falta por enfermedad. |
-| Marc Gilvert | \- | About us section | No |
-
 ## 21/04/2026
 
 | Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
