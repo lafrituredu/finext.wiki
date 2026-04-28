@@ -5,9 +5,9 @@ title: "\U0001F4C5 Daily Meetings [Sprint 2]"
 
 | Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
 |--------|----------------------------------------|-----------------------------|-----------------------------------------|
-| Eduardo Rubio |  |  |  |
-| Jeremy Intriago |  |  |  |
-| Marc Gilvert |  |  |  |
+| Eduardo Rubio | Arreglar  transacciones y hablar de los goals, recurrent transactions y transacciones pendientes. | Retrospective y review + revisar errores | Nuevas implementaciones |
+| Jeremy Intriago | Adelantar el sistema de feedback de los goals y hablar sobre las transacciones recurrentes | El aporte del goals y hacer el Retrospective y el review. | Siguen sin solucionar lo del ordenador y he tenido q cambiar a otro |
+| Marc Gilvert | Terminar la verificacion via email alregistrarse y hablar sobre las transacciones recurrentes | Retrospective y review + seguir con transacciones recurrentes | falta en la primera hora |
 
 ## 
 
@@ -16,7 +16,7 @@ title: "\U0001F4C5 Daily Meetings [Sprint 2]"
 | Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
 |--------|----------------------------------------|-----------------------------|-----------------------------------------|
 | Eduardo Rubio | \- | Revisar los cambios hablados sobre las transacciones. | Los cambios del proyecto |
-| Jeremy Intriago | Adelantar el Rol de goals \| |  |  |
+| Jeremy Intriago | Adelantar el Rol de goals  | Adelantar el sistema de feedback de los goals y hablar sobre las transacciones recurrentes | Problema con el inicio de sesiond del ordenador que bloqueo casi todo el dia |
 | Marc Gilvert | \- | Terminar la verificacion via email alregistrarse |  |
 
 ## 24/04/2026
