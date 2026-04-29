@@ -1,1 +1,1 @@
-![image.png](uploads/2296ed3cbe8ea7358c9f53ff25d7b763/image.png){width=900 height=535}
+![image.png](uploads/cecd4de7971ae3e62371b86a5a307b00/image.png){width=781 height=581}
