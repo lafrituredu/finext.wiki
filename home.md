@@ -32,7 +32,7 @@ Welcome to the **FiNext** project documentation. Here you will find all the rele
 
 ---
 
-### :red_circle: Sprint 1 — SCRUM Master: _Edu_
+### :green_circle: Sprint 1 — SCRUM Master: _Edu_
 
 | :clipboard: Item | :link: Link |
 |------------------|-------------|
@@ -44,7 +44,7 @@ Welcome to the **FiNext** project documentation. Here you will find all the rele
 
 ---
 
-### :white_circle: Sprint 2 — SCRUM Master: _Marc_
+### :red_circle: Sprint 2 — SCRUM Master: _Marc_
 
 | :clipboard: Item | :link: Link |
 |------------------|-------------|
