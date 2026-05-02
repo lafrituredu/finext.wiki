@@ -38,8 +38,8 @@ Welcome to the **FiNext** project documentation. Here you will find all the rele
 |------------------|-------------|
 | Daily Meetings | [View](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/home/DailyMeetings1) |
 | Product Backlog | Pending |
-| Sprint Review | Pending |
-| Sprint Retrospective | Pending |
+| Sprint Review | View |
+| Sprint Retrospective | View |
 | Documentation | Pending |
 
 ---
