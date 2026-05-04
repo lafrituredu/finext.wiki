@@ -37,10 +37,10 @@ Welcome to the **FiNext** project documentation. Here you will find all the rele
 | :clipboard: Item | :link: Link |
 |------------------|-------------|
 | Daily Meetings | [View](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/home/DailyMeetings1) |
-| Product Backlog | Pending |
+| Product Backlog | [View](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/FiNext/%60Product-Backlog) |
 | Sprint Review | [View](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/home/Sprints/SprintReview1) |
-| Sprint Retrospective | View |
-| Documentation | Pending |
+| Sprint Retrospective | [View](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/home/Sprints/SprintRetrospective1) |
+| Documentation | [View](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/home/Documentation) |
 
 ---
 
