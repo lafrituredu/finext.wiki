@@ -3,47 +3,19 @@ title: "\U0001F4C5 Daily Meetings [Sprint 2]"
 ---
 ## 04/05/2026
 
-<table>
-<tr>
-<th>Member</th>
-<th>
+| Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
+|--------|----------------------------------------|-----------------------------|-----------------------------------------|
+| Eduardo Rubio | hacer elreview, revisar codigoy seguir con facturas | arreglar facturas y revisar entrega | \- |
+| Jeremy Intriago | terminar el crud de goals y arreglar fallos internos + actualizar overview | arreglar errores de optimizacion + UI + empezar despliegue | \- |
+| Marc Gilvert | terminar perfil, mejorar token y modificar register | empezar a trabajar con transacciones recurrentes | \- |
 
-**What did you accomplish yesterday?**
-</th>
-<th>
+## 04/05/2026
 
-**What will you do today?**
-</th>
-<th>
-
-**Are there any blockers in your way?**
-</th>
-</tr>
-<tr>
-<td>Eduardo Rubio</td>
-<td>seguir con facturas y hacer el review </td>
-<td>retrospective y arreglar errores de facturas + organizar entrega</td>
-<td>
-
-\-
-</td>
-</tr>
-<tr>
-<td>Jeremy Intriago</td>
-<td>seguir con el aporte de goals, dejar listo el crud de categorias y hacer el review</td>
-<td>retrospective +revisar apartado de goals y organizar entrega</td>
-<td>
-
-1r hora falta
-</td>
-</tr>
-<tr>
-<td>Marc Gilvert</td>
-<td>Dejar el perfil casi terminado y hacer el review</td>
-<td>retrospective y terminar con el perfil + organizar entrega</td>
-<td>1r hora falta</td>
-</tr>
-</table>
+| Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
+|--------|----------------------------------------|-----------------------------|-----------------------------------------|
+| Eduardo Rubio | seguir con facturas y hacer el review | retrospective y arreglar errores de facturas + organizar entrega | \- |
+| Jeremy Intriago | seguir con el aporte de goals, dejar listo el crud de categorias y hacer el review | retrospective +revisar apartado de goals y organizar entrega | 1r hora falta |
+| Marc Gilvert | Dejar el perfil casi terminado y hacer el review | retrospective y terminar con el perfil + organizar entrega | 1r hora falta |
 
 ## 29/04/2026
 
