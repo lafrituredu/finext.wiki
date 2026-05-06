@@ -8,9 +8,9 @@
 
 **BILLS** (id (PK), user_id (FK), category_id (FK), name, date, type, total_amount, iva_percent, client, description, payment_method, plazos)
 
-**RECURRENT_TRANSACTIONS** (id (PK), user_id (FK), category_id (FK), name, type, total_amount, iva_percent, client, description, payment_method, frequency, start_date, next_run_date, end_date, active, is_deductible, deductible_percent, tax_note, last_generated_at)
+**RECURRENT_TRANSACTIONS** (id (PK), user_id (FK), category_id (FK), name, type, total_amount, iva_percent, client, description, payment_method, frequency, start_date, next_run_date, end_date, active, is_deductible, last_generated_at)
 
-**TRANSACTIONS** (id (PK), user_id (FK), recurrent_transaction_id (FK), category_id (FK), bill_id (FK), name, date, type, total_amount, iva_percent, client, description, payment_method, status, recurrent, recurrent_timer, is_deductible, deductible_percent, tax_note)
+**TRANSACTIONS** (id (PK), user_id (FK), recurrent_transaction_id (FK), category_id (FK), bill_id (FK), name, date, type, total_amount, iva_percent, client, description, payment_method, status, recurrent, recurrent_timer, is_deductible)
 
 **Relaciones**
 
@@ -25,4 +25,4 @@ CATEGORIES 1:N BILLS \
 CATEGORIES 1:N RECURRENT_TRANSACTIONS \
 CATEGORIES 1:N TRANSACTIONS \
 BILLS 1:N TRANSACTIONS \
-RECURRENT_TRANSACTIONS 1:N TRANSACTIONS** 
+RECURRENT_TRANSACTIONS 1:N TRANSACTIONS**
