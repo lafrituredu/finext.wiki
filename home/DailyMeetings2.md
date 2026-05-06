@@ -1,7 +1,15 @@
 ---
 title: "\U0001F4C5 Daily Meetings [Sprint 2]"
 ---
-## 04/05/2026
+## 06/05/2026
+
+| Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
+|--------|----------------------------------------|-----------------------------|-----------------------------------------|
+| Eduardo Rubio | arreglar facturas y revisar entrega  | dejar entrega lista para hoy arreglando errores y revisando proyecto | \- |
+| Jeremy Intriago | arreglar errores de optimizacion + UI + empezar despliegue | dejar entrega lista para hoy arreglando errores y revisando proyecto | \- |
+| Marc Gilvert | terminar transacciones recurrentes | dejar entrega lista para hoy arreglando errores y revisando proyecto | \- |
+
+## 05/05/2026
 
 | Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
 |--------|----------------------------------------|-----------------------------|-----------------------------------------|
