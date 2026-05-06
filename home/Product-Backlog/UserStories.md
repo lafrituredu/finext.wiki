@@ -68,6 +68,7 @@
 
 > **US16**\
 > As a user, I want to delete financial goals that I no longer need so I can keep my goals list organized and up to date.
+
 ---
 
 ### **Tax Features (Freelancers)**
@@ -107,3 +108,8 @@
 > **US24**
 >
 > As a user, I want to be able to customize my profile so I can organize it.
+
+### **Bills Management**
+
+> **US25**\
+> As a user, I want to record my bills so I can keep track of my finances.
