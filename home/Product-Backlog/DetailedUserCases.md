@@ -1439,6 +1439,220 @@ A1 – No data available
 
 # **UC22**
 
+<table>
+<tr>
+<th>User Case</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>Customize Grid Profile</td>
+</tr>
+<tr>
+<td>ID</td>
+<td>UC22</td>
+</tr>
+<tr>
+<td>Author</td>
+<td>Marc</td>
+</tr>
+<tr>
+<td>Date</td>
+<td>06/05/2026</td>
+</tr>
+<tr>
+<td>Description</td>
+<td>As a User I want to customize my dashboard grid profile to organize the widgets and information according to my preferences.</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>User</td>
+</tr>
+<tr>
+<td>Preconditions</td>
+<td>The user must be logged in and located on the dashboard page.</td>
+</tr>
+<tr>
+<td>Normal Flux:</td>
+<td>
+
+1. The user accesses the dashboard page.
+2. The user clicks the 'Customize Grid' button.
+3. The customization panel is displayed.
+4. The user drags, resizes or reorganizes the widgets inside the grid.
+5. The system previews the changes in real time.
+6. The user clicks the 'Save Changes' button.
+7. The system validates and stores the new grid configuration.
+8. The customized layout is applied to the dashboard.
+</td>
+</tr>
+<tr>
+<td>Alternative Flux:</td>
+<td>
+
+1. The user places a widget in an invalid area.
+2. The system blocks the action.
+3. The system displays an error message indicating the invalid position.
+4. The user remains in customization mode.
+5. The user clicks the 'Save Changes' button.
+6. The server fails to save the new configuration.
+7. The system displays a generic error message.
+8. The previous dashboard configuration remains unchanged.
+</td>
+</tr>
+<tr>
+<td>Postcondition</td>
+<td>The customized dashboard grid configuration is stored and linked to the user profile.</td>
+</tr>
+</table>
+
 # **UC23**
 
+<table>
+<tr>
+<th>User Case</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>Update Recurring Transactions</td>
+</tr>
+<tr>
+<td>ID</td>
+<td>UC23</td>
+</tr>
+<tr>
+<td>Author</td>
+<td>Marc</td>
+</tr>
+<tr>
+<td>Date</td>
+<td>06/05/2026</td>
+</tr>
+<tr>
+<td>Description</td>
+<td>As a User I want to update recurring transactions to keep my automatic financial records accurate and updated.</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>User</td>
+</tr>
+<tr>
+<td>Preconditions</td>
+<td>The user must be logged in and have at least one recurring transaction created.</td>
+</tr>
+<tr>
+<td>Normal Flux:</td>
+<td>
+
+ 1. The user accesses the recurring transactions section.
+ 2. The system displays the list of recurring transactions.
+ 3. The user selects a recurring transaction.
+ 4. The user clicks the 'Edit' button.
+ 5. The edit form is displayed with the current transaction data.
+ 6. The user modifies the desired fields.
+ 7. The user clicks the 'Save Changes' button.
+ 8. The system validates the new data.
+ 9. The recurring transaction is updated successfully.
+10. The system displays a confirmation message.
+</td>
+</tr>
+<tr>
+<td>Alternative Flux:</td>
+<td>
+
+#### A1 – Invalid data
+
+1. The user enters invalid or incomplete information.
+2. The system detects validation errors.
+3. The system displays the corresponding error messages.
+4. The recurring transaction is not updated.
+
+#### A2 – Server error
+
+1. The user submits the updated transaction form.
+2. The server fails to process the request.
+3. The system displays a generic error message.
+4. The user remains on the edit page.
+</td>
+</tr>
+<tr>
+<td>Postcondition</td>
+<td>The recurring transaction information is updated and stored in the database.</td>
+</tr>
+</table>
+
 # **UC24**
+
+<table>
+<tr>
+<th>User Case</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>Delete Recurring Transactions</td>
+</tr>
+<tr>
+<td>ID</td>
+<td>UC24</td>
+</tr>
+<tr>
+<td>Author</td>
+<td>Marc</td>
+</tr>
+<tr>
+<td>Date</td>
+<td>06/05/2026</td>
+</tr>
+<tr>
+<td>Description</td>
+<td>As a User I want to delete recurring transactions to remove automatic records that are no longer needed.</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>User</td>
+</tr>
+<tr>
+<td>Preconditions</td>
+<td>The user must be logged in and have at least one recurring transaction created.</td>
+</tr>
+<tr>
+<td>Normal Flux:</td>
+<td>
+
+1. The user accesses the recurring transactions section.
+2. The system displays the list of recurring transactions.
+3. The user selects a recurring transaction.
+4. The user clicks the 'Delete' button.
+5. The system displays a confirmation modal.
+6. The user confirms the deletion.
+7. The system removes the recurring transaction from the database.
+8. The system displays a confirmation message.
+</td>
+</tr>
+<tr>
+<td>Alternative Flux:</td>
+<td>
+
+#### A1 – User cancels deletion
+
+1. The confirmation modal is displayed.
+2. The user clicks the 'Cancel' button.
+3. The system closes the modal.
+4. The recurring transaction remains unchanged.
+
+#### A2 – Server error
+
+1. The user confirms the deletion.
+2. The server fails to delete the recurring transaction.
+3. The system displays a generic error message.
+4. The recurring transaction remains available.
+</td>
+</tr>
+<tr>
+<td>Postcondition</td>
+<td>The selected recurring transaction is permanently deleted from the database.</td>
+</tr>
+</table>
+
