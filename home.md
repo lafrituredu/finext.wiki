@@ -44,7 +44,9 @@ Welcome to the **FiNext** project documentation. Here you will find all the rele
 
 ---
 
-### :red_circle: Sprint 2 — SCRUM Master: _Marc_
+### 
+
+### :green_circle: Sprint 2 — SCRUM Master: _Marc_
 
 | :clipboard: Item | :link: Link |
 |------------------|-------------|
@@ -56,15 +58,15 @@ Welcome to the **FiNext** project documentation. Here you will find all the rele
 
 ---
 
-### :white_circle: Sprint 3 — SCRUM Master: _Jeremy_
+### :red_circle: Sprint 3 — SCRUM Master: _Jeremy_
 
 | :clipboard: Item | :link: Link |
 |------------------|-------------|
-| Daily Meetings | Pending |
-| Product Backlog | Pending |
-| Sprint Review | Pending |
-| Sprint Retrospective | Pending |
-| Documentation | Pending |
+| Daily Meetings | [View](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/home/DailyMeetings3) |
+| Product Backlog | [View](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/FiNext/%60Product-Backlog) |
+| Sprint Review | \- |
+| Sprint Retrospective | \- |
+| Documentation | [View](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/home/Documentation) |
 
 ---
 
