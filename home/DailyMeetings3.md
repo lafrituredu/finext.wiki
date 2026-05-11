@@ -6,8 +6,8 @@ title: "\U0001F4C5 Daily Meetings [Sprint 3]"
 | Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
 |--------|----------------------------------------|-----------------------------|-----------------------------------------|
 | Eduardo Rubio | \- | \- | No esta en bcn |
-| Jeremy Intriago | Comprobar problemas de seguridad en la api y arreglarlos | \| Comenzar con el apartado de generación de PDF \| | \- |
-| Marc Gilvert | \- | Continuar con las transacciones recurrentes | \- |
+| Jeremy Intriago | Comprobar problemas de seguridad en la api y arreglarlos | Comenzar con el apartado de generación de PDF  | \- |
+| Marc Gilvert | \- | Continuar con las transacciones recurrentes y forgot password | \- |
 
 s
 
@@ -18,7 +18,6 @@ s
 | Eduardo Rubio | \- | \- | \- |
 | Jeremy Intriago | Revisar servidor (despliegue) | Comprobar problemas de seguridad en la api | \- |
 | Marc Gilvert | \- | \- | \- |
-
 
 ## 07/05/2026
 
