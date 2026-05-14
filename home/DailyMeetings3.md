@@ -1,15 +1,25 @@
 ---
 title: "\U0001F4C5 Daily Meetings [Sprint 3]"
 ---
+## 
+
+## 13/05/2026
+
+| Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
+|--------|----------------------------------------|-----------------------------|-----------------------------------------|
+| Eduardo Rubio | Modficar y mejorar apartado de facturas + translate + dark mode fixes | Continuar arreglamdo problemas de la web y translates | \- |
+| Jeremy Intriago | Continuar con el aparte de generación PDF | Terminar el apartado de PDF | \- |
+| Marc Gilvert | \- | \- | \- |
+
+## 
+
 ## 11/05/2026
 
 | Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
 |--------|----------------------------------------|-----------------------------|-----------------------------------------|
 | Eduardo Rubio | \- | \- | No esta en bcn |
-| Jeremy Intriago | Comprobar problemas de seguridad en la api y arreglarlos | Comenzar con el apartado de generación de PDF  | \- |
+| Jeremy Intriago | Comprobar problemas de seguridad en la api y arreglarlos | Comenzar con el apartado de generación de PDF | \- |
 | Marc Gilvert | \- | Continuar con las transacciones recurrentes y forgot password | \- |
-
-s
 
 ## 08/05/2026
 
