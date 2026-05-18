@@ -1,6 +1,34 @@
 ---
 title: "\U0001F4C5 Daily Meetings [Sprint 3]"
 ---
+## 18/05/2026
+
+| Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
+|--------|----------------------------------------|-----------------------------|-----------------------------------------|
+| Eduardo Rubio | Refactorizar codigo de transactions y areglos generales | Refactorizar codigo y mejorar codigo general. | \- |
+| Jeremy Intriago | \- | Continuar con la página de taxes | \- |
+| Marc Gilvert | \- | \- | \-1h |
+
+## 
+
+## 15/05/2026
+
+| Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
+|--------|----------------------------------------|-----------------------------|-----------------------------------------|
+| Eduardo Rubio | \- | \- | \- |
+| Jeremy Intriago | \- | \- | \- |
+| Marc Gilvert | \- | \- | \- |
+
+## 
+
+## 14/05/2026
+
+| Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
+|--------|----------------------------------------|-----------------------------|-----------------------------------------|
+| Eduardo Rubio | \- | \- | \- |
+| Jeremy Intriago | \- | \- | \- |
+| Marc Gilvert | \- | \- | \- |
+
 ## 
 
 ## 13/05/2026
