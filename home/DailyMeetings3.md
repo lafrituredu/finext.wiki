@@ -1,6 +1,24 @@
 ---
 title: "\U0001F4C5 Daily Meetings [Sprint 3]"
 ---
+## 20/05/2026
+
+| Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
+|--------|----------------------------------------|-----------------------------|-----------------------------------------|
+| Eduardo Rubio | Refactorizar facturas + categories translate | Refactorizar form bills + form categorias | \- |
+| Jeremy Intriago | Acabar los calculos de taxes y empezar los estilo | Acabar toda la página de taxes | \- |
+| Marc Gilvert | Arreglar errpres y corregir recurrentes + estilos PDF de importes | páginas legales +  SEO | \- |
+
+## 19/05/2026
+
+| Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
+|--------|----------------------------------------|-----------------------------|-----------------------------------------|
+| Eduardo Rubio | Refactorizar codigo y mejorar codigo general. | Refactorizar facturas + categories translate | \- |
+| Jeremy Intriago | Continuar con la página de taxes | Acabar los calculos de taxes y empezar los estilo | \- |
+| Marc Gilvert | \- | Arreglar errpres y corregir recurrentes + estilos PDF de importes | \- |
+
+## 
+
 ## 18/05/2026
 
 | Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
