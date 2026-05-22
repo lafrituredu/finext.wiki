@@ -1,13 +1,31 @@
 ---
 title: "\U0001F4C5 Daily Meetings [Sprint 3]"
 ---
+## 22/05/2026
+
+| Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
+|--------|----------------------------------------|-----------------------------|-----------------------------------------|
+| Eduardo Rubio | Refactorizar, filtros categorias + contact | Manual de user | \- |
+| Jeremy Intriago | Acabar errores de calculo y mejorar problemas de codigo + animaciones en el home | Manual de despliegue + Deploy | \- |
+| Marc Gilvert | Corregir profile y general | Despliegue + Manual de admin | \- |
+
+## 
+
+## 21/05/2026
+
+| Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
+|--------|----------------------------------------|-----------------------------|-----------------------------------------|
+| Eduardo Rubio | Refactorizar form bills + form categorias | Refactorizar, filtros categorias + contact | \- |
+| Jeremy Intriago | Acabar toda la página de taxes | Acabar errores de calculo y mejorar problemas de codigo + animaciones en el home | \- |
+| Marc Gilvert | páginas legales + SEO | Corregir profile y general | \- |
+
 ## 20/05/2026
 
 | Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
 |--------|----------------------------------------|-----------------------------|-----------------------------------------|
 | Eduardo Rubio | Refactorizar facturas + categories translate | Refactorizar form bills + form categorias | \- |
 | Jeremy Intriago | Acabar los calculos de taxes y empezar los estilo | Acabar toda la página de taxes | \- |
-| Marc Gilvert | Arreglar errpres y corregir recurrentes + estilos PDF de importes | páginas legales +  SEO | \- |
+| Marc Gilvert | Arreglar errpres y corregir recurrentes + estilos PDF de importes | páginas legales + SEO | \- |
 
 ## 19/05/2026
 
