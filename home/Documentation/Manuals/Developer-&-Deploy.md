@@ -68,7 +68,6 @@ For the backend the framework used is **Laravel**, the name of the dir is “Bac
 </tr>
 </table>
 
-
 **Models:**
 
 **Controllers:**
@@ -118,7 +117,6 @@ GOOGLE_FRONTEND_REDIRECT_URI=https://finext.cat/auth/google/callback
 </tr>
 </table>
 
-
 **Create database:**
 
 php artisan migrate:fresh
@@ -139,7 +137,7 @@ Route::get('/{any}', function(){
 
 And the api.php:
 
-__
+<span dir="">__</span>
 
 All the models look quite similar, lets see an example:
 
@@ -163,13 +161,13 @@ For working on the project, we decided to create a directory dedicated to the AP
 
     └───src
 
-        ├───api                			 \<- Services used to fetch data from the API
+        ├───api                \<- Services used to fetch data from the API
 
         ├───assets
 
-        │   └───icons				\<- Web icons
+        │   └───icons \<- Web icons
 
-        ├───components			\<- Reusable components used across pages
+        ├───components \<- Reusable components used across pages
 
         │   ├───bills
 
@@ -185,17 +183,17 @@ For working on the project, we decided to create a directory dedicated to the AP
 
         │   └───transactions
 
-        ├───contexts				\<- Context data (for no useless refetch)
+        ├───contexts \<- Context data (for no useless refetch)
 
-        ├───language				\<- Folder containing language JSON files
+        ├───language \<- Folder containing language JSON files
 
         │   ├───en
 
         │   └───es
 
-        ├───pages				\<- Frontend pages
+        ├───pages \<- Frontend pages
 
-        └───utils				\<- Utility functions
+        └───utils \<- Utility functions
 
 **Api**
 
