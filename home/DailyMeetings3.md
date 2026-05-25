@@ -1,6 +1,15 @@
 ---
 title: "\U0001F4C5 Daily Meetings [Sprint 3]"
 ---
+## 25/05/2026
+
+| Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
+|--------|----------------------------------------|-----------------------------|-----------------------------------------|
+| Eduardo Rubio | Arreglar errores de código y etc.. | Video home, contact, about us, | \- |
+| Jeremy Intriago | Manual de despliegue + Deploy | Manual de despliegue + Deploy, Animations en contact + about us | \- |
+| Marc Gilvert | Corregir profile y general | Corregir oAuth y correos en deploy + manual | \- |
+
+
 ## 22/05/2026
 
 | Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
@@ -47,17 +56,17 @@ title: "\U0001F4C5 Daily Meetings [Sprint 3]"
 
 ## 
 
-## 15/05/2026
+## 15/05/2026 (La data de estos días se borró)
 
-| Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
-|--------|----------------------------------------|-----------------------------|-----------------------------------------|
+| Member |  **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
+|--------|-----------------------------------------|-----------------------------|-----------------------------------------|
 | Eduardo Rubio | \- | \- | \- |
 | Jeremy Intriago | \- | \- | \- |
 | Marc Gilvert | \- | \- | \- |
 
 ## 
 
-## 14/05/2026
+## 14/05/2026 (La data de estos días se borró)
 
 | Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
 |--------|----------------------------------------|-----------------------------|-----------------------------------------|
