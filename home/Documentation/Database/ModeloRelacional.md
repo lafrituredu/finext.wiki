@@ -1,4 +1,4 @@
-**USERS** (id (PK), username, email, password, full_name, phone_number, rol, email_verified_at, avatar)
+**USERS** (id (PK), username, email, password, full_name, phone_number, rol, email_verified_at, avatar,google_id)
 
 **AUTONOMOS** (user_id (PK+FK), dni, birth_date, modulo_iva, civil_state, company, irpf)
 
