@@ -1,5 +1,5 @@
 ---
-title: "\U0001F4C5 Daily Meetings [Sprint 3]"
+# Daily Meetings [Sprint 3]
 ---
 ## 25/05/2026
 
