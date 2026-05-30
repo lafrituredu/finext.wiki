@@ -13,7 +13,7 @@ Welcome to the **FiNext** project documentation. Here you will find all the rele
 
 ---
 
-## :man_running: Sprint Planning
+## :runner: Sprint Planning
 
 ---
 
