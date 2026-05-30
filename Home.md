@@ -22,7 +22,7 @@ Welcome to the **FiNext** project documentation. Here you will find all the rele
 | :clipboard: Item | :link: Link |
 |------------------|-------------|
 | Daily Meetings | [View](https://github.com/lafrituredu/finext/wiki/DailyMeetings0) |
-| Product Backlog | [View](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/FiNext/%60Product-Backlog) |
+| Product Backlog | [View](https://github.com/lafrituredu/finext/wiki/Product-Backlog) |
 | Sprint Review | [View](https://github.com/lafrituredu/finext/wiki/SprintReview0) |
 | Sprint Retrospective | [View](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/home/Sprints/SprintRetrospective0) |
 | Documentation | [View](https://github.com/lafrituredu/finext/wiki/Documentation) |
@@ -34,7 +34,7 @@ Welcome to the **FiNext** project documentation. Here you will find all the rele
 | :clipboard: Item | :link: Link |
 |------------------|-------------|
 | Daily Meetings | [View](https://github.com/lafrituredu/finext/wiki/DailyMeetings1) |
-| Product Backlog | [View](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/FiNext/%60Product-Backlog) |
+| Product Backlog | [View](https://github.com/lafrituredu/finext/wiki/Product-Backlog) |
 | Sprint Review | [View](https://github.com/lafrituredu/finext/wiki/SprintReview1) |
 | Sprint Retrospective | [View](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/home/Sprints/SprintRetrospective1) |
 | Documentation | [View](https://github.com/lafrituredu/finext/wiki/Documentation) |
@@ -48,7 +48,7 @@ Welcome to the **FiNext** project documentation. Here you will find all the rele
 | :clipboard: Item | :link: Link |
 |------------------|-------------|
 | Daily Meetings | [View](https://github.com/lafrituredu/finext/wiki/DailyMeetings2) |
-| Product Backlog | [View](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/FiNext/%60Product-Backlog) |
+| Product Backlog | [View](https://github.com/lafrituredu/finext/wiki/Product-Backlog) |
 | Documentation | [View](https://github.com/lafrituredu/finext/wiki/Documentation) |
 
 ---
@@ -58,7 +58,7 @@ Welcome to the **FiNext** project documentation. Here you will find all the rele
 | :clipboard: Item | :link: Link |
 |------------------|-------------|
 | Daily Meetings | [View](https://github.com/lafrituredu/finext/wiki/DailyMeetings3) |
-| Product Backlog | [View](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/FiNext/%60Product-Backlog) |
+| Product Backlog | [View](https://github.com/lafrituredu/finext/wiki/Product-Backlog) |
 | Documentation | [View](https://github.com/lafrituredu/finext/wiki/Documentation) |
 
 ---
