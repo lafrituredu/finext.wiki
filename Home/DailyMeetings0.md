@@ -1,7 +1,7 @@
 ---
 ## Daily Meetings [Sprint 0]
 ---
-## 26/03/2026
+### 26/03/2026
 
 | Member | **What did you accomplish yesterday?** | **What will you do today?** | **Are there any blockers in your way?** |
 |--------|----------------------------------------|-----------------------------|-----------------------------------------|
