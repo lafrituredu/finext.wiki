@@ -49,8 +49,6 @@ Welcome to the **FiNext** project documentation. Here you will find all the rele
 |------------------|-------------|
 | Daily Meetings | [View](https://github.com/lafrituredu/finext/wiki/DailyMeetings2) |
 | Product Backlog | [View](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/FiNext/%60Product-Backlog) |
-| Sprint Review | [View](https://github.com/lafrituredu/finext/wiki/SprintReview2) |
-| Sprint Retrospective | [View](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/home/Sprints/Sprint-Retrospective-2) |
 | Documentation | [View](https://github.com/lafrituredu/finext/wiki/Documentation) |
 
 ---
