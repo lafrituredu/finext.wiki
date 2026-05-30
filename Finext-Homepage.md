@@ -61,16 +61,4 @@ Welcome to the **FiNext** project documentation. Here you will find all the rele
 |------------------|-------------|
 | Daily Meetings | [View](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/home/DailyMeetings3) |
 | Product Backlog | [View](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/FiNext/%60Product-Backlog) |
-| Sprint Review | \- |
-| Sprint Retrospective | \- |
 | Documentation | [View](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/home/Documentation) |
-
----
-
-* Sprint states
-
-  :white_circle:_TODO_
-
-  :red_circle:_Current_
-
-  :green_circle:_Completed_
