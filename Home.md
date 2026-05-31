@@ -24,7 +24,7 @@ Welcome to the **FiNext** project documentation. Here you will find all the rele
 | Daily Meetings | [View](https://github.com/lafrituredu/finext/wiki/DailyMeetings0) |
 | Product Backlog | [View](https://github.com/lafrituredu/finext/wiki/Product-Backlog) |
 | Sprint Review | [View](https://github.com/lafrituredu/finext/wiki/SprintReview0) |
-| Sprint Retrospective | [View](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/home/Sprints/SprintRetrospective0) |
+| Sprint Retrospective | [View](https://github.com/lafrituredu/finext/wiki/SprintRetrospective0) |
 | Documentation | [View](https://github.com/lafrituredu/finext/wiki/Documentation) |
 
 ---
@@ -36,7 +36,7 @@ Welcome to the **FiNext** project documentation. Here you will find all the rele
 | Daily Meetings | [View](https://github.com/lafrituredu/finext/wiki/DailyMeetings1) |
 | Product Backlog | [View](https://github.com/lafrituredu/finext/wiki/Product-Backlog) |
 | Sprint Review | [View](https://github.com/lafrituredu/finext/wiki/SprintReview1) |
-| Sprint Retrospective | [View](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/home/Sprints/SprintRetrospective1) |
+| Sprint Retrospective | [View](https://github.com/lafrituredu/finext/wiki/SprintRetrospective1) |
 | Documentation | [View](https://github.com/lafrituredu/finext/wiki/Documentation) |
 
 ---
