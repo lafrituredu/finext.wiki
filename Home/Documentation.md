@@ -1,7 +1,7 @@
-# :pencil: [Wireframes](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/home/Documentation/Wireframes)
+# :pencil: [Wireframes](https://github.com/lafrituredu/finext/wiki/Wireframes)
 
-# :paintbrush: [Mockups](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/home/Documentation/Mockups)
+# :paintbrush: [Mockups](https://github.com/lafrituredu/finext/wiki/Mockups)
 
-# :oil: [Database](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/home/Documentation/Database)
+# 🛢️ [Database](https://github.com/lafrituredu/finext/wiki/Database)
 
-# :art:[Style Guide](https://gitlab.com/provencat/daw/2526/2526dawg2/-/wikis/FiNext/Documentation/StyleGuide)
+# :art:[Style Guide](https://github.com/lafrituredu/finext/wiki/StyleGuide)
