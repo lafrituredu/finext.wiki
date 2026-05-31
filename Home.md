@@ -1,4 +1,4 @@
-<img src="uploads/310f469ae9c8cca16ea5579d29f28e16/FiNextLogo.png" width="25"  alt="FiNext Logo"> # FiNext - Project Wiki
+<img src="uploads/310f469ae9c8cca16ea5579d29f28e16/FiNextLogo.png" width="25"  alt="FiNext Logo"><strong> FiNext - Project Wiki</strong>
 
 Welcome to the **FiNext** project documentation. Here you will find all the relevant information about planning, development, and project tracking.
 
